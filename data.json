@@ -3879,6 +3879,81 @@
     }
   ],
   "research": {
+    "tech:disease-detection-ai-e6de6af5-c002-426c-9cd9-cfdef115192a": {
+      "level": 6,
+      "explainer": "disease-detection-ai",
+      "explainer_text": {
+        "headline": "A camera can pick up stress inside a leaf, often before any symptom is visible.",
+        "caption": "A neural network on a phone or field device can flag it offline, with accuracy that depends on local training data."
+      },
+      "description": [
+        "This technology leverages computer vision, primarily convolutional neural networks, to analyze images for crop health issues. Data is sourced from ground-level multispectral cameras, smartphone applications, and aerial drones. By analyzing near-infrared and thermal bands, these systems can detect stress signals like altered chlorophyll fluorescence or leaf temperature changes, often before visible symptoms appear. Edge computing enables real-time, offline analysis on mobile devices and field hardware.",
+        "As of late 2026, the system provides expert-level diagnostics to smallholder farmers and cooperatives, reducing the need for costly agronomist visits or laboratory tests. Smartphone-based disease identification apps are readily available for immediate field diagnosis, and research institutions are actively building regional disease libraries. Model accuracy is contingent on region-specific training data that accounts for local conditions, crop genetics, and disease strains.",
+        "Future advancements are anticipated to integrate plant monitoring with weather forecasts, soil sensor data, and broader surveillance networks to proactively predict and manage disease outbreaks. Continued development in data annotation and model generalization will be key to overcoming current limitations."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1956",
+          "event": "Colwell showed in Hilgardia that photo interpreters can detect cereal disease infection centres (wheat and oat rusts) on aerial photographs early enough for control, and estimate severity from large-scale colour photographs. This is the principle that crop disease can be read from images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://econpapers.repec.org/RePEc:ags:hilgar:381798",
+            "title": "Determining the prevalence of certain cereal crop diseases by means of aerial photography"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2010-07-27",
+          "event": "The Institute of Vegetables and Flowers filed a patent for a machine-vision method and system for real-time diagnosis of vegetable leaf diseases in fields and greenhouses.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/CN102334422A/en",
+            "title": "CN102334422A - Machine vision based real-time diagnosis method and system of vegetable leaf diseases"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2016-04-11",
+          "event": "Mohanty, Hughes and Salathé trained a deep CNN on 54,306 PlantVillage leaf images and classified 14 crops and 26 diseases at 99.35% on held-out data (lab-condition images).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1604.03169",
+            "title": "Using Deep Learning for Image-Based Plant Disease Detection"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2017",
+          "event": "Johannes et al. (Tecnalia, BASF) reported a mobile-capture image diagnosis algorithm for septoria, rust and tan spot of wheat, tested with 7 mobile devices on more than 3500 images from pilot sites in Spain and Germany.",
+          "confidence": "low",
+          "source": {
+            "url": "https://agris.fao.org/search/en/records/65df8f607c7033e84bee1ebd",
+            "title": "Automatic plant disease diagnosis using mobile capture devices, applied on a wheat use case"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-05-04",
+          "event": "Cassava disease CNN deployed in a mobile app and tested on images and video of 720 diseased leaflets in a field in Tanzania.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1805.08692",
+            "title": "Assessing a mobile-based deep learning model for plant disease surveillance"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-12-18",
+          "event": "Mrisho et al. evaluated the offline PlantVillage Nuru object-detection app in the field in Tanzania (Mkuranga) and Kenya (Busia) against researchers, extension officers and farmers; Nuru diagnosed cassava CMD and CBSD at 65%, above extension agents (40-58%) and farmers (18-31%).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775399",
+            "title": "Accuracy of a Smartphone-Based Object Detection Model, PlantVillage Nuru, in Identifying the Foliar Symptoms of the Viral Diseases of Cassava–CMD and CBSD"
+          }
+        }
+      ]
+    },
     "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
       "level": 8,
       "explainer": "floating-homes-for-climate-adaptation",
@@ -5023,6 +5098,51 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        }
+      ]
+    },
+    "tech:ai-biodiversity-monitoring-1b7685fa-8a46-4998-866a-9a869c31f87a": {
+      "level": 7,
+      "explainer": "ai-biodiversity-monitoring",
+      "explainer_text": {
+        "headline": "Machine learning reads field data to identify species and spot threats, beyond the reach of manual surveys.",
+        "caption": "Sound, camera, satellite and eDNA data from remote areas can raise early alerts for illegal logging, poaching or deforestation."
+      },
+      "description": [
+        "Automated ecosystem tracking combines acoustic sensors, camera traps, satellite imagery, and eDNA sampling with machine learning to identify species and assess habitat health. Algorithms process diverse data streams to detect subtle patterns, distinguish thousands of species, and identify environmental threats.",
+        "This technology addresses limitations of manual surveys by providing continuous, automated observation networks for vast and remote areas. It enables rapid alerts for illegal logging, poaching, or deforestation, allowing for timely intervention and reducing ecological damage. Continuous data collection offers new insights into ecosystem dynamics, species population fluctuations, and climate change impacts.",
+        "Early implementations in tropical rainforests and marine protected areas demonstrate effectiveness in tracking endangered species and detecting environmental threats. These AI-powered systems are becoming essential for planetary stewardship, providing early warning capabilities for adaptive management and guiding conservation strategies."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1997-12",
+          "event": "Kogan and Margoliash (Univ. of Chicago) compared dynamic time warping and hidden Markov models for automatic recognition of bird song units in continuous recordings of zebra finches and indigo buntings.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://auditory.org/asamtgs/asa97snd/4pABa/4pABa4.html",
+            "title": "Automated recognition of bird song elements from continuous recordings (ASA 134th Meeting)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2017-03-16",
+          "event": "Norouzzadeh et al. showed deep CNNs identify, count and describe animals in 3.2 million real Snapshot Serengeti camera-trap images (48 species) at over 93.8% accuracy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1703.05830",
+            "title": "Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-07",
+          "event": "Singita Grumeti Fund began operating a TrailGuard AI camera with image recognition at Grumeti Game Reserve, one unit in July 2017, then six more.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.mongabay.com/2018/06/this-tiny-camera-aims-to-catch-poachers-before-they-kill/",
+            "title": "This tiny camera aims to catch poachers before they kill"
+          }
         }
       ]
     },
@@ -6215,126 +6335,6 @@
     },
     "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d": {},
     "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983": {},
-    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
-    "tech:ai-biodiversity-monitoring-1b7685fa-8a46-4998-866a-9a869c31f87a": {
-      "level": 7,
-      "explainer": "ai-biodiversity-monitoring",
-      "explainer_text": {
-        "headline": "Machine learning reads field data to identify species and spot threats, beyond the reach of manual surveys.",
-        "caption": "Sound, camera, satellite and eDNA data from remote areas can raise early alerts for illegal logging, poaching or deforestation."
-      },
-      "description": [
-        "Automated ecosystem tracking combines acoustic sensors, camera traps, satellite imagery, and eDNA sampling with machine learning to identify species and assess habitat health. Algorithms process diverse data streams to detect subtle patterns, distinguish thousands of species, and identify environmental threats.",
-        "This technology addresses limitations of manual surveys by providing continuous, automated observation networks for vast and remote areas. It enables rapid alerts for illegal logging, poaching, or deforestation, allowing for timely intervention and reducing ecological damage. Continuous data collection offers new insights into ecosystem dynamics, species population fluctuations, and climate change impacts.",
-        "Early implementations in tropical rainforests and marine protected areas demonstrate effectiveness in tracking endangered species and detecting environmental threats. These AI-powered systems are becoming essential for planetary stewardship, providing early warning capabilities for adaptive management and guiding conservation strategies."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1997-12",
-          "event": "Kogan and Margoliash (Univ. of Chicago) compared dynamic time warping and hidden Markov models for automatic recognition of bird song units in continuous recordings of zebra finches and indigo buntings.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://auditory.org/asamtgs/asa97snd/4pABa/4pABa4.html",
-            "title": "Automated recognition of bird song elements from continuous recordings (ASA 134th Meeting)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2017-03-16",
-          "event": "Norouzzadeh et al. showed deep CNNs identify, count and describe animals in 3.2 million real Snapshot Serengeti camera-trap images (48 species) at over 93.8% accuracy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1703.05830",
-            "title": "Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-07",
-          "event": "Singita Grumeti Fund began operating a TrailGuard AI camera with image recognition at Grumeti Game Reserve, one unit in July 2017, then six more.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.mongabay.com/2018/06/this-tiny-camera-aims-to-catch-poachers-before-they-kill/",
-            "title": "This tiny camera aims to catch poachers before they kill"
-          }
-        }
-      ]
-    },
-    "tech:disease-detection-ai-e6de6af5-c002-426c-9cd9-cfdef115192a": {
-      "level": 6,
-      "explainer": "disease-detection-ai",
-      "explainer_text": {
-        "headline": "A camera can pick up stress inside a leaf, often before any symptom is visible.",
-        "caption": "A neural network on a phone or field device can flag it offline, with accuracy that depends on local training data."
-      },
-      "description": [
-        "This technology leverages computer vision, primarily convolutional neural networks, to analyze images for crop health issues. Data is sourced from ground-level multispectral cameras, smartphone applications, and aerial drones. By analyzing near-infrared and thermal bands, these systems can detect stress signals like altered chlorophyll fluorescence or leaf temperature changes, often before visible symptoms appear. Edge computing enables real-time, offline analysis on mobile devices and field hardware.",
-        "As of late 2026, the system provides expert-level diagnostics to smallholder farmers and cooperatives, reducing the need for costly agronomist visits or laboratory tests. Smartphone-based disease identification apps are readily available for immediate field diagnosis, and research institutions are actively building regional disease libraries. Model accuracy is contingent on region-specific training data that accounts for local conditions, crop genetics, and disease strains.",
-        "Future advancements are anticipated to integrate plant monitoring with weather forecasts, soil sensor data, and broader surveillance networks to proactively predict and manage disease outbreaks. Continued development in data annotation and model generalization will be key to overcoming current limitations."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1956",
-          "event": "Colwell showed in Hilgardia that photo interpreters can detect cereal disease infection centres (wheat and oat rusts) on aerial photographs early enough for control, and estimate severity from large-scale colour photographs. This is the principle that crop disease can be read from images.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://econpapers.repec.org/RePEc:ags:hilgar:381798",
-            "title": "Determining the prevalence of certain cereal crop diseases by means of aerial photography"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2010-07-27",
-          "event": "The Institute of Vegetables and Flowers filed a patent for a machine-vision method and system for real-time diagnosis of vegetable leaf diseases in fields and greenhouses.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/CN102334422A/en",
-            "title": "CN102334422A - Machine vision based real-time diagnosis method and system of vegetable leaf diseases"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2016-04-11",
-          "event": "Mohanty, Hughes and Salathé trained a deep CNN on 54,306 PlantVillage leaf images and classified 14 crops and 26 diseases at 99.35% on held-out data (lab-condition images).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1604.03169",
-            "title": "Using Deep Learning for Image-Based Plant Disease Detection"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2017",
-          "event": "Johannes et al. (Tecnalia, BASF) reported a mobile-capture image diagnosis algorithm for septoria, rust and tan spot of wheat, tested with 7 mobile devices on more than 3500 images from pilot sites in Spain and Germany.",
-          "confidence": "low",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65df8f607c7033e84bee1ebd",
-            "title": "Automatic plant disease diagnosis using mobile capture devices, applied on a wheat use case"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-05-04",
-          "event": "Cassava disease CNN deployed in a mobile app and tested on images and video of 720 diseased leaflets in a field in Tanzania.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1805.08692",
-            "title": "Assessing a mobile-based deep learning model for plant disease surveillance"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-12-18",
-          "event": "Mrisho et al. evaluated the offline PlantVillage Nuru object-detection app in the field in Tanzania (Mkuranga) and Kenya (Busia) against researchers, extension officers and farmers; Nuru diagnosed cassava CMD and CBSD at 65%, above extension agents (40-58%) and farmers (18-31%).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775399",
-            "title": "Accuracy of a Smartphone-Based Object Detection Model, PlantVillage Nuru, in Identifying the Foliar Symptoms of the Viral Diseases of Cassava–CMD and CBSD"
-          }
-        }
-      ]
-    }
+    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {}
   }
 }
