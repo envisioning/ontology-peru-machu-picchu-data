@@ -1,7 +1,7 @@
 {
   "slug": "peru-machu-picchu",
   "repo_dir": "",
-  "registry_count": 1563,
+  "registry_count": 2016,
   "org": {
     "id": "org:peru-machu-picchu",
     "name": "Historic Sanctuary of Machu Picchu",
@@ -1539,12 +1539,6 @@
       "metric1": 7,
       "adjacent_neighbors": [
         {
-          "tech_id": "tech:autonomous-direct-air-capture-08f8ad97-2545-4b76-a067-0b9e5c73dd73",
-          "title": "Autonomous Direct Air Capture",
-          "summary": "AI-powered DAC systems using renewable energy for self-regulating CO2 capture",
-          "score": 0.660078
-        },
-        {
           "tech_id": "tech:disease-detection-ai-e6de6af5-c002-426c-9cd9-cfdef115192a",
           "title": "Disease Detection AI",
           "summary": "AI-powered computer vision for early detection of crop diseases, pests, and nutrient deficiencies",
@@ -1703,10 +1697,10 @@
           "score": 0.772883
         },
         {
-          "tech_id": "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a",
-          "title": "Multimodal Emotion AI",
-          "summary": "Algorithms integrating facial, voice, body language, and biosignals for emotion interpretation",
-          "score": 0.726864
+          "tech_id": "tech:behavioral-sandbox-simulators-08f1057b-f6c1-4209-9c3d-692fdb5795eb",
+          "title": "Behavioral Sandbox Simulators",
+          "summary": "Virtual environments testing nudges and choice design on population behavior at scale",
+          "score": 0.66158
         }
       ]
     },
@@ -1734,6 +1728,18 @@
           "title": "Spatial Journalism",
           "summary": "Immersive news using volumetric video and spatial audio for embodied presence",
           "score": 0.711405
+        },
+        {
+          "tech_id": "tech:spatial-computing-headsets-18bf0753-e08e-4fe6-af0e-4902fec6e795",
+          "title": "Spatial Computing Headsets",
+          "summary": "Mixed reality headsets blending digital content with real-world environments for immersive storytelling",
+          "score": 0.716759
+        },
+        {
+          "tech_id": "tech:synthetic-media-detection-systems-459e8575-feed-43a8-b910-d192a5734f2d",
+          "title": "Synthetic Media Detection Systems",
+          "summary": "AI systems detecting synthetic media, facing an arms race with generation techniques",
+          "score": 0.655569
         }
       ]
     },
@@ -1767,6 +1773,12 @@
           "title": "Virtual & Telepresence Tourism",
           "summary": "Immersive remote travel via VR, 360° video, and telepresence robots",
           "score": 0.700117
+        },
+        {
+          "tech_id": "tech:tourism-risk-intelligence-platforms-cbeb3713-fbba-4ef5-9cad-8ffb5cf8646f",
+          "title": "Tourism Risk Intelligence Platforms",
+          "summary": "Geospatial analytics aggregate health, climate, and geopolitical data for travel risk assessment",
+          "score": 0.683595
         }
       ]
     },
@@ -1814,6 +1826,49 @@
       ]
     },
     {
+      "tech_id": "tech:fiber-optic-ground-and-slope-monitoring-69948ea1-28c3-4006-b2c4-d10421364978",
+      "relevance": "high",
+      "discovery_hop": "direct",
+      "org_context": "Could warn of slope movement along the Urubamba rail corridor and the Inca Trail ravines before a rockslide.",
+      "status": "active",
+      "posture": "observe",
+      "overlaps": [
+        {
+          "node_id": "geotechnical-slope-monitoring",
+          "kind": "augments"
+        },
+        {
+          "node_id": "urubamba-rail-corridor",
+          "kind": "augments"
+        }
+      ],
+      "last_scanned_at": null,
+      "canonical_title": "Fiber-Optic Ground and Slope Monitoring",
+      "canonical_summary": "Fiber-optic cables as distributed sensors for continuous ground and slope monitoring",
+      "collection_label": null,
+      "metric1": 7,
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:real-time-tailings-dam-monitoring-e29517dc-34ee-4c3b-910b-7a67db17ae6b",
+          "title": "Real-Time Tailings Dam Monitoring",
+          "summary": "Integrated sensor networks and AI for continuous structural monitoring of mining waste storage facilities",
+          "score": 0.762315
+        },
+        {
+          "tech_id": "tech:hyperspectral-imaging-drones-1d49cc50-9d86-4f9e-bef5-769bf603743a",
+          "title": "Hyperspectral Imaging Drones",
+          "summary": "Hyperspectral drones map mineral deposits and alteration zones with high resolution",
+          "score": 0.686329
+        },
+        {
+          "tech_id": "tech:robotic-drilling-rigs-3b29c274-324f-4bd9-8bf7-7733729d1de9",
+          "title": "Robotic Drilling Rigs",
+          "summary": "Automated drilling rigs reduce human intervention and personnel exposure in hazardous zones",
+          "score": 0.680959
+        }
+      ]
+    },
+    {
       "tech_id": "tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6",
       "relevance": "high",
       "discovery_hop": "direct",
@@ -1843,6 +1898,12 @@
           "title": "Autonomous Field Robots",
           "summary": "Robots for precision farming: harvesting, weeding, and crop monitoring",
           "score": 0.701202
+        },
+        {
+          "tech_id": "tech:ai-supply-chain-orchestration-43b75a10-199b-46be-9506-df072398b9d9",
+          "title": "AI Supply Chain Orchestration",
+          "summary": "AI systems autonomously coordinating logistics operations across supply chains",
+          "score": 0.64618
         }
       ]
     },
@@ -2020,12 +2081,6 @@
       "metric1": 7,
       "adjacent_neighbors": [
         {
-          "tech_id": "tech:automatic-lod-generation-6697e6e7-021d-4008-b9c1-5f9166312083",
-          "title": "Automatic LOD Generation",
-          "summary": "ML-driven mesh simplification for optimized game engine assets",
-          "score": 0.652871
-        },
-        {
           "tech_id": "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905",
           "title": "Volumetric Capture Studios",
           "summary": "3D hologram capture rigs for games and XR, creating navigable actor assets",
@@ -2036,49 +2091,12 @@
           "title": "Neural Radiance Fields (NeRF) Streaming",
           "summary": "Learned volumetric scenes streamed to clients for local rendering of new viewpoints",
           "score": 0.666568
-        }
-      ]
-    },
-    {
-      "tech_id": "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
-      "relevance": "high",
-      "discovery_hop": "direct",
-      "org_context": "Geotechnical slope-stability, rainfall, and seismic sensor arrays monitoring Urubamba canyon rockslides and Inca Trail ravines.",
-      "status": "active",
-      "posture": "observe",
-      "overlaps": [
-        {
-          "node_id": "geotechnical-slope-monitoring",
-          "kind": "augments"
         },
         {
-          "node_id": "urubamba-rail-corridor",
-          "kind": "augments"
-        }
-      ],
-      "last_scanned_at": null,
-      "canonical_title": "Sensor Arrays",
-      "canonical_summary": "Multi-domain detection systems operating across electromagnetic and non-EM sensing modalities",
-      "collection_label": null,
-      "metric1": 5,
-      "adjacent_neighbors": [
-        {
-          "tech_id": "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d",
-          "title": "Remote Weapons System Disabling",
-          "summary": "Reported UAP capability to remotely disable aircraft avionics, weapons systems, and military electronics during encounte",
-          "score": 0.743649
-        },
-        {
-          "tech_id": "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983",
-          "title": "Cloaking",
-          "summary": "Reducing detection across optical, radar, infrared, and other electromagnetic sensing modes",
-          "score": 0.741486
-        },
-        {
-          "tech_id": "tech:directed-energy-paralysis-arrays-bd46c872-d905-426a-9fa7-e33611c01103",
-          "title": "Directed-Energy Paralysis Arrays",
-          "summary": "Non-lethal beam systems claimed to temporarily disrupt neuromuscular control in biological targets",
-          "score": 0.698864
+          "tech_id": "tech:real-time-path-tracing-engines-54d76c5d-ad39-488a-88e2-10df1aede158",
+          "title": "Real-Time Path Tracing Engines",
+          "summary": "GPU-accelerated rendering with AI denoisers for photorealistic game visuals",
+          "score": 0.666612
         }
       ]
     },
@@ -2112,6 +2130,12 @@
           "title": "Digital Destination Twins",
           "summary": "Virtual destination replicas simulating tourist flows for optimized visitor management",
           "score": 0.718673
+        },
+        {
+          "tech_id": "tech:synthetic-travel-data-generation-942b3de3-4a5c-478e-8b28-3fd4b0cf29a2",
+          "title": "Synthetic Travel Data Generation",
+          "summary": "AI-generated travel data mimicking real patterns while ensuring privacy",
+          "score": 0.704159
         }
       ]
     }
@@ -2454,7 +2478,7 @@
       "observed_at": "2026-09-05",
       "tech_ids": [
         "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434",
-        "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946"
+        "tech:fiber-optic-ground-and-slope-monitoring-69948ea1-28c3-4006-b2c4-d10421364978"
       ],
       "target_node_ids": [
         "inca-trail-network",
@@ -2656,7 +2680,7 @@
       "summary": "PeruRail cancelled six Machupicchu–Hidroeléctrica trains on November 2, 2026 after a rockslide at km 111+800 in Puente Ruinas, foreshadowing the longer December closure.",
       "observed_at": "2026-11-02",
       "tech_ids": [
-        "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
+        "tech:fiber-optic-ground-and-slope-monitoring-69948ea1-28c3-4006-b2c4-d10421364978",
         "tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca"
       ],
       "target_node_ids": [
@@ -2745,7 +2769,7 @@
       "summary": "PeruRail suspended six daily local and Expedition train frequencies between Machupicchu and Hidroeléctrica on December 8, 2026 following a rockslide at km 111+800 in Puente Ruinas.",
       "observed_at": "2026-12-08",
       "tech_ids": [
-        "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
+        "tech:fiber-optic-ground-and-slope-monitoring-69948ea1-28c3-4006-b2c4-d10421364978",
         "tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f"
       ],
       "target_node_ids": [
@@ -2775,7 +2799,7 @@
       "summary": "On December 10, 2026 PeruRail confirmed that Ferrocarril Transandino kept the Machupicchu–Hidroeléctrica line closed indefinitely after the KP 111+800 rockslide, with no reopening date.",
       "observed_at": "2026-12-10",
       "tech_ids": [
-        "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
+        "tech:fiber-optic-ground-and-slope-monitoring-69948ea1-28c3-4006-b2c4-d10421364978",
         "tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6"
       ],
       "target_node_ids": [
@@ -3268,7 +3292,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-26T19:21:10.285Z",
+  "built_at": "2026-12-27T14:18:10.188Z",
   "implications": [
     {
       "id": "imp-2026-caps-rates",
@@ -3687,7 +3711,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:peru-machu-picchu",
-    "checked_at": "2026-12-26T19:21:10.215Z",
+    "checked_at": "2026-12-27T14:18:10.146Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -3758,6 +3782,12 @@
       {
         "kind": "stale_high_relevance_tech",
         "severity": "high",
+        "entity_id": "tech:fiber-optic-ground-and-slope-monitoring-69948ea1-28c3-4006-b2c4-d10421364978",
+        "message": "High-relevance technology 'tech:fiber-optic-ground-and-slope-monitoring-69948ea1-28c3-4006-b2c4-d10421364978' has never been scanned for signals."
+      },
+      {
+        "kind": "stale_high_relevance_tech",
+        "severity": "high",
         "entity_id": "tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6",
         "message": "High-relevance technology 'tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6' has never been scanned for signals."
       },
@@ -3778,12 +3808,6 @@
         "severity": "high",
         "entity_id": "tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b",
         "message": "High-relevance technology 'tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b' has never been scanned for signals."
-      },
-      {
-        "kind": "stale_high_relevance_tech",
-        "severity": "high",
-        "entity_id": "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
-        "message": "High-relevance technology 'tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946' has never been scanned for signals."
       },
       {
         "kind": "stale_measure",
@@ -3879,81 +3903,6 @@
     }
   ],
   "research": {
-    "tech:disease-detection-ai-e6de6af5-c002-426c-9cd9-cfdef115192a": {
-      "level": 6,
-      "explainer": "disease-detection-ai",
-      "explainer_text": {
-        "headline": "A camera can pick up stress inside a leaf, often before any symptom is visible.",
-        "caption": "A neural network on a phone or field device can flag it offline, with accuracy that depends on local training data."
-      },
-      "description": [
-        "This technology leverages computer vision, primarily convolutional neural networks, to analyze images for crop health issues. Data is sourced from ground-level multispectral cameras, smartphone applications, and aerial drones. By analyzing near-infrared and thermal bands, these systems can detect stress signals like altered chlorophyll fluorescence or leaf temperature changes, often before visible symptoms appear. Edge computing enables real-time, offline analysis on mobile devices and field hardware.",
-        "As of late 2026, the system provides expert-level diagnostics to smallholder farmers and cooperatives, reducing the need for costly agronomist visits or laboratory tests. Smartphone-based disease identification apps are readily available for immediate field diagnosis, and research institutions are actively building regional disease libraries. Model accuracy is contingent on region-specific training data that accounts for local conditions, crop genetics, and disease strains.",
-        "Future advancements are anticipated to integrate plant monitoring with weather forecasts, soil sensor data, and broader surveillance networks to proactively predict and manage disease outbreaks. Continued development in data annotation and model generalization will be key to overcoming current limitations."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1956",
-          "event": "Colwell showed in Hilgardia that photo interpreters can detect cereal disease infection centres (wheat and oat rusts) on aerial photographs early enough for control, and estimate severity from large-scale colour photographs. This is the principle that crop disease can be read from images.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://econpapers.repec.org/RePEc:ags:hilgar:381798",
-            "title": "Determining the prevalence of certain cereal crop diseases by means of aerial photography"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2010-07-27",
-          "event": "The Institute of Vegetables and Flowers filed a patent for a machine-vision method and system for real-time diagnosis of vegetable leaf diseases in fields and greenhouses.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/CN102334422A/en",
-            "title": "CN102334422A - Machine vision based real-time diagnosis method and system of vegetable leaf diseases"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2016-04-11",
-          "event": "Mohanty, Hughes and Salathé trained a deep CNN on 54,306 PlantVillage leaf images and classified 14 crops and 26 diseases at 99.35% on held-out data (lab-condition images).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1604.03169",
-            "title": "Using Deep Learning for Image-Based Plant Disease Detection"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2017",
-          "event": "Johannes et al. (Tecnalia, BASF) reported a mobile-capture image diagnosis algorithm for septoria, rust and tan spot of wheat, tested with 7 mobile devices on more than 3500 images from pilot sites in Spain and Germany.",
-          "confidence": "low",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65df8f607c7033e84bee1ebd",
-            "title": "Automatic plant disease diagnosis using mobile capture devices, applied on a wheat use case"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2018-05-04",
-          "event": "Cassava disease CNN deployed in a mobile app and tested on images and video of 720 diseased leaflets in a field in Tanzania.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1805.08692",
-            "title": "Assessing a mobile-based deep learning model for plant disease surveillance"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-12-18",
-          "event": "Mrisho et al. evaluated the offline PlantVillage Nuru object-detection app in the field in Tanzania (Mkuranga) and Kenya (Busia) against researchers, extension officers and farmers; Nuru diagnosed cassava CMD and CBSD at 65%, above extension agents (40-58%) and farmers (18-31%).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775399",
-            "title": "Accuracy of a Smartphone-Based Object Detection Model, PlantVillage Nuru, in Identifying the Foliar Symptoms of the Viral Diseases of Cassava–CMD and CBSD"
-          }
-        }
-      ]
-    },
     "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
       "level": 8,
       "explainer": "floating-homes-for-climate-adaptation",
@@ -4096,113 +4045,6 @@
         }
       ]
     },
-    "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a": {
-      "level": 7,
-      "explainer": "multimodal-emotion-ai",
-      "explainer_text": {
-        "headline": "Face, voice, body language and biosignals are fused into one reading of emotion.",
-        "caption": "Reading the channels together tackles ambiguity that single-channel or self-reporting methods struggle to capture."
-      },
-      "description": [
-        "Multimodal Emotion AI represents a sophisticated approach to understanding human emotional states by simultaneously analyzing multiple channels of affective expression. These algorithms integrate data from facial micro-expressions, vocal prosody, body language, and physiological signals, leveraging deep learning to fuse disparate data streams into coherent emotional assessments. The cross-cultural dimension is critical, requiring training datasets that encompass globally diverse populations to avoid cultural biases.",
-        "The primary challenge these systems address is the inherent ambiguity and complexity of human emotional expression, which traditional single-channel or self-reporting methods struggle to capture. This capability enables more responsive and empathetic interactions across various domains, from adaptive learning systems to automotive interfaces that detect driver stress. Recent research focuses on adaptive models for edge AI and cross-cultural robustness, enhancing practical deployment.",
-        "Current applications span call centers, therapeutic settings, and market research, with automotive manufacturers exploring integration into driver monitoring systems. As privacy concerns evolve, the technology is moving toward more consent-based, transparent implementations, ultimately enabling more emotionally intelligent interactions."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Mehrabian and Ferris measured how listeners infer attitude from facial expression and tone of voice together. The two channels contributed in a 3:2 ratio. This is an early report that affect is carried and decoded across combined nonverbal channels.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Albert_Mehrabian",
-            "title": "Albert Mehrabian"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1995",
-          "event": "Picard (MIT Media Lab) formulated affective computing, proposing models for computer recognition of human emotion and applications in learning, HCI and health.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://vismod.media.mit.edu/pub/tech-reports/TR-321-ABSTRACT.html",
-            "title": "TR#321: Affective Computing"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1998-04",
-          "event": "Chen, Huang, Miyasato and Nakatsu reported audio plus video emotion recognition, with higher rates than either modality alone, at IEEE FG 1998 in Nara.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/2861469.htm",
-            "title": "Multimodal human emotion/expression recognition (IEEE FG 1998 record)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2005",
-          "event": "Kapoor and Picard built a multi-sensor system that fuses face, posture and computer activity to classify interest in children solving an educational puzzle on a computer. Fusion gave over 86% accuracy, above any single modality. The page does not state whether the setting was a school.",
-          "confidence": "low",
-          "source": {
-            "url": "http://www.media.mit.edu/publications/multimodal-affect-recognition-in-learning-environments-2/",
-            "title": "Multimodal Affect Recognition in Learning Environments"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2009",
-          "event": "Arroyo, Cooper, Burleson, Woolf et al. ran a math tutor with four emotion sensors (face camera, posture chair, pressure mouse, skin-conductance bracelet) in two classroom experiments in real schools. Sensor data predicted over 60% of the variance in students' self-reported emotions.",
-          "confidence": "high",
-          "source": {
-            "url": "https://edweek.org/policy-politics/scholars-test-emotion-sensitive-tutoring-software/2009/12",
-            "title": "Scholars Test Emotion-Sensitive Tutoring Software"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2019-01",
-          "event": "Kia, with the MIT Media Lab Affective Computing group, showed the R.E.A.D. system at CES 2019. It reads driver emotion from facial expression, heart rate and electrodermal activity and adapts the cabin in real time. It ran in a mockup interior.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cleantechnica.com/2019/01/25/kia-r-e-a-d-s-your-moods-adapts-the-interior/",
-            "title": "Kia R.E.A.D.s Your Moods & Adapts The Interior"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-004"
-        },
-        {
-          "year": 2022,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-020"
-        },
-        {
-          "year": 2023,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-327"
-        }
-      ]
-    },
     "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810": {
       "level": 7,
       "explainer": "spatial-journalism",
@@ -4265,6 +4107,83 @@
             "url": "https://www.moguravr.com/nyt-model-ar/",
             "title": "NYT model AR (Ashley Graham volumetric AR)"
           }
+        }
+      ]
+    },
+    "tech:spatial-computing-headsets-18bf0753-e08e-4fe6-af0e-4902fec6e795": {
+      "level": 8,
+      "explainer": "spatial-computing-headsets",
+      "explainer_text": {
+        "headline": "The headset senses the room and draws digital objects into your view of it.",
+        "caption": "A virtual element can stay anchored to a real spot, so a story can use the furniture already in the room."
+      },
+      "description": [
+        "Spatial computing headsets merge digital content with physical spaces, transforming entertainment with immersive storytelling and interactive experiences. These devices use advanced sensors and displays to overlay computer-generated imagery onto the user's real-world view, enabling virtual elements to interact realistically with the environment. Unlike VR, they offer a passthrough view of the surroundings, allowing for seamless integration of digital and physical realms.",
+        "This technology addresses the long-standing industry challenge of creating deeply immersive entertainment accessible in homes. It empowers creators to anchor narratives to specific locations, turning any room into a venue for unique experiences like virtual concerts or interactive games that incorporate physical furniture. This shifts the economics of premium content, reducing reliance on dedicated venues and enabling new distribution models.",
+        "Early adoption focuses on premium narratives and live events, with hybrid formats combining traditional and spatial elements. As display and processing technologies advance, photorealism is increasing, blurring the lines between physical and digital. Spatial computing headsets are positioned to become a significant platform for premium, interactive content, potentially rivaling traditional screens as production and distribution mature."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1968",
+          "event": "Ivan Sutherland and students built a head-tracked, partly see-through stereoscopic head-mounted display that overlaid computer graphics on the real room.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/The_Sword_of_Damocles_(virtual_reality)",
+            "title": "The Sword of Damocles (virtual reality)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1968",
+          "event": "The first fully functional integrated HMD system (display, head tracker, computer) was operational by the end of the 1960s.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/The_Sword_of_Damocles_(virtual_reality)",
+            "title": "The Sword of Damocles (virtual reality)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015-01-21",
+          "event": "Microsoft showed working HoloLens mixed reality headset prototypes in press hands-on demos.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Microsoft_HoloLens",
+            "title": "Microsoft HoloLens"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-03-30",
+          "event": "Microsoft began shipping the $3,000 HoloLens Development Edition to developers.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.pcworld.com/article/420314/hololens-is-here-microsoft-begins-shipping-hardware-to-developers.html",
+            "title": "HoloLens is here: Microsoft begins shipping hardware to developers"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Head-mounted displays (HMDs), which offer more robust, immersive functionality than smart glasses but are too cumbersome and restrictive for casual use on the go, are more commonly worn in controlled workplace environments or for relatively stationary entertainment and gaming.",
+          "verdict": "renamed",
+          "about": {
+            "title": "HMDs, VR Headsets, and Smart Helmets",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-206"
+        },
+        {
+          "year": 2024,
+          "statement": "While early virtual reality headsets offered consumers an escapist diversion, the technology is maturing, and developers are now targeting more pragmatic industries and experiences.",
+          "verdict": null,
+          "about": {
+            "title": "Headsets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-131"
         }
       ]
     },
@@ -4489,80 +4408,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-094"
-        }
-      ]
-    },
-    "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6": {
-      "level": 9,
-      "explainer": "hyperspectral-imaging",
-      "explainer_text": {
-        "headline": "Light split into hundreds of narrow bands helps identify what a surface is made of.",
-        "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
-      },
-      "description": [
-        "Hyperspectral imaging combines spectroscopy and digital imaging, capturing a detailed electromagnetic spectrum for every pixel across visible, near-infrared, and shortwave-infrared wavelengths. Because different materials absorb and reflect light uniquely, software can classify minerals, plant stress, plastics, gases, and biological tissues without physical sampling.",
-        "Deployed on Earth-observation satellites, agricultural drones, industrial sorting lines, and clinical instruments, hyperspectral systems are shrinking into compact, lower-cost payloads paired with AI spectral unmixing. Adoption is paced by sensor cost, data volume, and calibration complexity."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1983",
-          "event": "JPL's Airborne Imaging Spectrometer (AIS) first collected data in 1983 (Cuprite, Nevada) and showed minerals can be identified directly from an aircraft.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19860002151",
-            "title": "Airborne Imaging Spectrometer (AIS) workshop proceedings overview"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1984-11",
-          "event": "JPL reports the built AIS instrument: 32 cross-track pixels, each in 128 spectral bands (1.2 to 2.4 micrometers), gathering science and engineering data.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://repository.exst.jaxa.jp/dspace/handle/a-is/394605",
-            "title": "Airborne imaging spectrometer - A new tool for remote sensing"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1984-03",
-          "event": "Hunter College team evaluates AIS data from an experimental C-130 flight over a naturally vegetated test site, with ground truth.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19850011186",
-            "title": "Preliminary evaluation of the airborne imaging spectrometer for vegetation analysis"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1987",
-          "event": "NASA JPL's AVIRIS, a 224-channel airborne imaging spectrometer (400-2500 nm), first measured spectral images.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Airborne_Visible/Infrared_Imaging_Spectrometer",
-            "title": "Airborne Visible/Infrared Imaging Spectrometer"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1989",
-          "event": "ITRES flew and sold the first commercial CASI airborne imaging spectrometer.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.itres.com/?p=10001",
-            "title": "ITRES company history"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-01",
-          "event": "Market report on hyperspectral imaging profiles many suppliers (Headwall, Specim, Resonon, Corning, Cubert, Ximea, imec, among others) and sizes the market at USD 301.4 million in 2024.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.researchandmarkets.com/report/hyperspectral-imaging",
-            "title": "Hyperspectral Imaging Market"
-          }
         }
       ]
     },
@@ -4957,103 +4802,6 @@
         }
       ]
     },
-    "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905": {
-      "level": 9,
-      "explainer": "volumetric-capture-studios",
-      "explainer_text": {
-        "headline": "A ring of calibrated cameras turns a performance into a 3D actor that can be viewed from any side.",
-        "caption": "Games and XR can reuse the captured actor without bespoke CGI, though cost per minute and data volumes remain high."
-      },
-      "description": [
-        "Multi-camera rigs surround performers with hundreds of calibrated RGB and depth cameras, synchronized lighting, and high-bandwidth recorders. This allows for the reconstruction of every pose, cloth fold, and facial nuance as a watertight 3D asset. Reconstruction pipelines stitch these feeds into voxel grids or Gaussian splats, retarget them onto rigs, and export USD or Unreal-ready sequences. Some studios also capture IMU data and audio, creating fully immersive performances ready for VR or AR playback.",
-        "AAA game teams utilize volumetric libraries for lifelike background actors, while sports broadcasters integrate volumetric athletes into mixed-reality desk shows. Live-service titles can feature \"digital cameos\" from musicians or influencers without bespoke CGI, and filmmaking workflows can reuse captured stunts across sequels. Shared capture hubs also enable micro-studios to rent time for producing cinematic cutscenes.",
-        "The technology is TRL 7, with commercial operators like Metastage, 8i, and Microsoft Mixed Reality Capture. However, cost per minute and data volumes remain high. Standards efforts within MPEG's V3C and Apple/Adobe's Reality codecs aim to make volumetric assets streamable over consumer networks, while cloud reconstruction reduces turnaround times. As capture trucks, pop-up domes, and affordable sensor kits proliferate, volumetric performances are expected to become more accessible."
-      ],
-      "history": [
-        {
-          "level": 4,
-          "reached_on": "1995",
-          "event": "CMU built the 3D Dome, a geodesic dome with 51 cameras, as a lab rig for reconstructing 3D scenes of real events.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
-            "title": "Virtualized Reality history"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2010",
-          "event": "4DViews set up a volumetric video recording studio in Tokyo for Crescent Inc.'s DigiCast studio, an early commercial installation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.4dviews.com/about-us",
-            "title": "About us - 4Dviews"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018",
-          "event": "4Dviews launched HOLOSYS, a volumetric capture system sold with software licence and training.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.4dviews.com/about-us",
-            "title": "About us - 4Dviews"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2019-10-31",
-          "event": "Several operators sold volumetric capture: Microsoft's studios and licensed partners Metastage (Los Angeles) and Dimension (London), with customers such as The New York Times, the British Open and Madonna.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.microsoft.com/source/features/work-life/microsoft-mixed-reality-capture-studios-create-holograms-to-educate-and-entertain/",
-            "title": "Microsoft Mixed Reality Capture Studios create holograms to educate and entertain"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "A pivotal technology for developing XR experiences, volumetric video is the capture of a space, figure, or event in 3D.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Volumetric Video",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-138"
-        },
-        {
-          "year": 2022,
-          "statement": "A pivotal technology for developing XR experiences and environments in the metaverse that emulate real spaces, volumetric video is the capture of a space, figure, or event in 3D.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Volumetric Video",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-169"
-        },
-        {
-          "year": 2023,
-          "statement": "A pivotal technology for generating XR content in the metaverse that emulates real spaces and forms, volumetric video is a method of capturing dynamic environments and figures in 3D.",
-          "verdict": "faded",
-          "about": {
-            "title": "Volumetric Video",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-203"
-        },
-        {
-          "year": 2024,
-          "statement": "Volumetric capture and highspeed connectivity are enabling larger-than-life hologram shows, with digital 3D renderings of human and animal performers alike taking over every stage.",
-          "verdict": null,
-          "about": {
-            "title": "The Holographic Live Performance",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-693"
-        }
-      ]
-    },
     "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
       "level": 7,
       "explainer": "digital-destination-twins",
@@ -5098,96 +4846,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        }
-      ]
-    },
-    "tech:ai-biodiversity-monitoring-1b7685fa-8a46-4998-866a-9a869c31f87a": {
-      "level": 7,
-      "explainer": "ai-biodiversity-monitoring",
-      "explainer_text": {
-        "headline": "Machine learning reads field data to identify species and spot threats, beyond the reach of manual surveys.",
-        "caption": "Sound, camera, satellite and eDNA data from remote areas can raise early alerts for illegal logging, poaching or deforestation."
-      },
-      "description": [
-        "Automated ecosystem tracking combines acoustic sensors, camera traps, satellite imagery, and eDNA sampling with machine learning to identify species and assess habitat health. Algorithms process diverse data streams to detect subtle patterns, distinguish thousands of species, and identify environmental threats.",
-        "This technology addresses limitations of manual surveys by providing continuous, automated observation networks for vast and remote areas. It enables rapid alerts for illegal logging, poaching, or deforestation, allowing for timely intervention and reducing ecological damage. Continuous data collection offers new insights into ecosystem dynamics, species population fluctuations, and climate change impacts.",
-        "Early implementations in tropical rainforests and marine protected areas demonstrate effectiveness in tracking endangered species and detecting environmental threats. These AI-powered systems are becoming essential for planetary stewardship, providing early warning capabilities for adaptive management and guiding conservation strategies."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1997-12",
-          "event": "Kogan and Margoliash (Univ. of Chicago) compared dynamic time warping and hidden Markov models for automatic recognition of bird song units in continuous recordings of zebra finches and indigo buntings.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://auditory.org/asamtgs/asa97snd/4pABa/4pABa4.html",
-            "title": "Automated recognition of bird song elements from continuous recordings (ASA 134th Meeting)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2017-03-16",
-          "event": "Norouzzadeh et al. showed deep CNNs identify, count and describe animals in 3.2 million real Snapshot Serengeti camera-trap images (48 species) at over 93.8% accuracy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/1703.05830",
-            "title": "Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-07",
-          "event": "Singita Grumeti Fund began operating a TrailGuard AI camera with image recognition at Grumeti Game Reserve, one unit in July 2017, then six more.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.mongabay.com/2018/06/this-tiny-camera-aims-to-catch-poachers-before-they-kill/",
-            "title": "This tiny camera aims to catch poachers before they kill"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
-      "level": 8,
-      "explainer": "autonomous-rail-operations-ato",
-      "explainer_text": {
-        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
-        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
-      },
-      "description": [
-        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
-        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
-        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
-      ],
-      "history": [
-        {
-          "level": 6,
-          "reached_on": "1996",
-          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
-          "confidence": "low",
-          "source": {
-            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
-            "title": "Alstom demonstrates retrofitted remote-controlled train"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-10-02",
-          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
-          "confidence": "high",
-          "source": {
-            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
-            "title": "Rio Tinto operates first fully autonomous test train"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-05-18",
-          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
-            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
-          }
         }
       ]
     },
@@ -5809,6 +5467,419 @@
         }
       ]
     },
+    "tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b": {
+      "level": 7,
+      "explainer": "participatory-planning-platforms",
+      "explainer_text": {
+        "headline": "Residents can explore a planning proposal online and comment on it, beyond limited public hearings.",
+        "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
+      },
+      "description": [
+        "Participatory Planning Platforms leverage digital tools to democratize urban planning, moving beyond traditional top-down approaches. These platforms integrate interactive visualizations, surveys, and deliberation features, often using GIS and 3D modeling, to allow residents to engage with spatial development proposals. By making planning documents accessible and visual, they facilitate community input, addressing local needs and potential inequalities.",
+        "The value lies in scaling participation beyond limited public hearings. Web and mobile interfaces allow residents to explore proposals, understand trade-offs, and contribute ideas conveniently. Advanced systems connect with urban digital twins for real-time impact analysis, surfacing concerns early. This transparency and documented feedback provide richer data for planners and empower diverse voices.",
+        "Cities are deploying these platforms with varying sophistication, from feedback gathering to comprehensive digital governance. While challenges like digital access and ensuring representative input persist, these tools are crucial for balancing expert knowledge with local wisdom in urban development, fostering socially legitimate and technically sound projects."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1996-07",
+          "event": "The term public participation GIS is coined at NCGIA meetings (Orono workshop, July 1996), formulating GIS use for public participation in planning.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Public_participation_geographic_information_system",
+            "title": "Public participation geographic information system"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1998-06",
+          "event": "University of Leeds puts the web-based Virtual Slaithwaite PPGIS online for a village planning exercise.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ppgis.manchester.ac.uk/projects/slaithwaite",
+            "title": "The Slaithwaite Public Participation Geographical Information System"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2001-12",
+          "event": "Leeds group reports live testing of two web-based public participation GIS systems, one local (Slaithwaite) and one regional, in real participation settings.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ideas.repec.org/a/sae/envirb/v28y2001i6p907-921.html",
+            "title": "Public Participation, GIS, and Cyberdemocracy: Evaluating on-Line Spatial Decision Support Systems"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-05",
+          "event": "HafenCity University CityScienceLab and MIT Media Lab run FindingPlaces in Hamburg: residents use an interactive CityScope city model linked to GIS in 34 workshops (May to July 2016, nearly 400 participants) to propose refugee housing sites; 161 sites proposed, 6 recommended for implementation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www-prod.media.mit.edu/projects/finding-places/overview/",
+            "title": "Finding Places — MIT Media Lab project overview"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-01-21",
+          "event": "City of Helsinki runs a Maptionnaire survey to start its Helsinki 2050 master plan; about 4,700 residents place over 33,000 ideas on a city map. Mapita, the company behind the product, was founded in 2011.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.maptionnaire.com/customer-stories/helsinki-community-engagement-tool",
+            "title": "Helsinki community engagement tool (Maptionnaire customer story)"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-field-robots-9e6c71cf-39d8-42a2-b9b8-9cd4e6449631": {
+      "level": 7,
+      "explainer": "autonomous-field-robotics",
+      "explainer_text": {
+        "headline": "A field robot reads each plant and acts only on the one that needs it.",
+        "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
+      },
+      "description": [
+        "Fleets of lightweight, multi-agent robots navigate fields with high precision, utilizing sensors like multispectral cameras and LIDAR. AI vision models enable them to identify weeds, assess plant health, and perform targeted actions such as micro-fertigation or mechanical harvesting with centimeter accuracy. These platforms are often solar-assisted or battery-swappable, minimizing soil compaction and allowing for continuous, 24/7 operation. Task coordination occurs over mesh networks, enabling efficient swarm behavior.",
+        "The deployment of these robotic swarms enables new agricultural practices. Farmers can precisely spot-treat weeds, apply nutrients on a per-plant basis, and harvest delicate crops with reduced damage. Companies are reporting significant reductions in herbicide use and labor hours, alongside enhanced in-season data collection for field digital twins. Key challenges include ruggedizing sensors for harsh environments, ensuring cybersecurity for fleet operations, and developing accessible financing models for smaller farms.",
+        "Future developments aim to integrate soil-health sensors and variable-depth implements, allowing robots to autonomously close the sensing-to-actuation loop. If these challenges are met, autonomous field robotics could become standard equipment for efficient, labor-light agriculture."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1981-11-20",
+          "event": "Timothy Pryor filed a patent for 'Robot tractors'. Cameras and a microcomputer guide farm machinery along crop rows with no operator, and a remote monitor tracks the tractor. The patent also claims automatic picking.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4482960A/en",
+            "title": "US4482960A - Robot tractors"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1991-06",
+          "event": "A University of California team (Slaughter et al.) field-tested a robotic cultivator. Camera-based pattern recognition found the plant-row centerline and positioned the tools. Both methods worked in real field conditions at 3 to 5 times normal speed.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US5442552",
+            "title": "US5442552A - Robotic cultivator"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Silsoe Research Institute publicly demonstrated a vision-guided autonomous vehicle spot-spraying cauliflower plants at Wrest Park.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://silsoeresearch.org.uk/plant-husbandry/nick-tillett.html",
+            "title": "Nick Tillett – Plant Husbandry"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Products and services using Robotic farm swarms are generally available around 2027",
+          "verdict": null,
+          "about": {
+            "title": "Robotic farm swarms",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-037"
+        },
+        {
+          "year": 2014,
+          "statement": "Products and services using Agricultural robots are generally available around 2021",
+          "verdict": "hit",
+          "about": {
+            "title": "Agricultural robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
+        }
+      ]
+    },
+    "tech:autonomous-rail-operations-ato-a6f551a1-dfd6-43d4-a8bd-40007573412b": {
+      "level": 8,
+      "explainer": "autonomous-rail-operations-ato",
+      "explainer_text": {
+        "headline": "Sensors and AI take over the driver's job of watching the track and braking the train.",
+        "caption": "Trains can run with no staff on board inside safety zones that move with them, though commercial mainline use is still limited as of 2026."
+      },
+      "description": [
+        "The highest grade of railway automation, Autonomous Rail Operations (ATO), runs trains without human intervention or onboard staff. As of 2026, this technology relies on sophisticated sensor arrays, real-time positioning, and artificial intelligence to detect obstacles and manage speed and braking. Moving block signalling replaces traditional fixed track sections with dynamic safety zones that adapt to each train's movement.",
+        "Railways are under pressure to increase capacity on existing infrastructure while simultaneously cutting operational costs. Driver shortages are a significant concern for many rail networks, and automation offers a direct solution. Beyond addressing staffing issues, automated operation promises improved punctuality and more precise timetabling, leading to greater efficiency.",
+        "As of 2026, several railway operators have initiated pilot programs for fully automated operation on mainline networks, with commercial deployment remaining limited. Early trials in Europe and Asia have demonstrated technical feasibility, particularly on freight corridors and specific passenger routes. However, substantial regulatory, safety certification, and public acceptance challenges must be overcome before widespread adoption can occur. Expansion is anticipated to begin with dedicated freight lines and specific passenger corridors before extending to mixed-traffic mainlines."
+      ],
+      "history": [
+        {
+          "level": 6,
+          "reached_on": "1996",
+          "event": "Deutsche Bahn ran a driverless freight shuttle with a Class 364 diesel shunter on mainline track near Salzgitter (Volkswagen engine plant to Wolfsburg plant). The transport ministry required a staff member in the cab.",
+          "confidence": "low",
+          "source": {
+            "url": "https://railwaygazette.com/alstom-demonstrates-retrofitted-remote-controlled-train/67471.article",
+            "title": "Alstom demonstrates retrofitted remote-controlled train"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-10-02",
+          "event": "Rio Tinto ran its first fully autonomous freight train on its Pilbara iron-ore network, a 100 km pilot from Wombat Junction to Paraburdoo with no driver on board, monitored by Rio Tinto and the national rail regulator (ONRSR).",
+          "confidence": "high",
+          "source": {
+            "url": "https://railwaygazette.com/rio-tinto-operates-first-fully-autonomous-test-train/45248.article",
+            "title": "Rio Tinto operates first fully autonomous test train"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-05-18",
+          "event": "The Office of the National Rail Safety Regulator accredited Rio Tinto for autonomous operation of trains on its Pilbara network, the first such accreditation for a driverless rail operation in Australia. The first loaded driverless pit-to-port delivery followed on 2018-07-10.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.computerworld.com/article/1658921/rio-tinto-s-autonomous-trains-get-regulator-s-go-ahead.html",
+            "title": "Rio Tinto's autonomous trains get regulator's go-ahead"
+          }
+        }
+      ]
+    },
+    "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905": {
+      "level": 9,
+      "explainer": "volumetric-capture-studios",
+      "explainer_text": {
+        "headline": "A ring of calibrated cameras turns a performance into a 3D actor that can be viewed from any side.",
+        "caption": "Games and XR can reuse the captured actor without bespoke CGI, though cost per minute and data volumes remain high."
+      },
+      "description": [
+        "Multi-camera rigs surround performers with hundreds of calibrated RGB and depth cameras, synchronized lighting, and high-bandwidth recorders. This allows for the reconstruction of every pose, cloth fold, and facial nuance as a watertight 3D asset. Reconstruction pipelines stitch these feeds into voxel grids or Gaussian splats, retarget them onto rigs, and export USD or Unreal-ready sequences. Some studios also capture IMU data and audio, creating fully immersive performances ready for VR or AR playback.",
+        "AAA game teams utilize volumetric libraries for lifelike background actors, while sports broadcasters integrate volumetric athletes into mixed-reality desk shows. Live-service titles can feature \"digital cameos\" from musicians or influencers without bespoke CGI, and filmmaking workflows can reuse captured stunts across sequels. Shared capture hubs also enable micro-studios to rent time for producing cinematic cutscenes.",
+        "The technology is TRL 7, with commercial operators like Metastage, 8i, and Microsoft Mixed Reality Capture. However, cost per minute and data volumes remain high. Standards efforts within MPEG's V3C and Apple/Adobe's Reality codecs aim to make volumetric assets streamable over consumer networks, while cloud reconstruction reduces turnaround times. As capture trucks, pop-up domes, and affordable sensor kits proliferate, volumetric performances are expected to become more accessible."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "CMU built the 3D Dome, a geodesic dome with 51 cameras, as a lab rig for reconstructing 3D scenes of real events.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
+            "title": "Virtualized Reality history"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2010",
+          "event": "4DViews set up a volumetric video recording studio in Tokyo for Crescent Inc.'s DigiCast studio, an early commercial installation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.4dviews.com/about-us",
+            "title": "About us - 4Dviews"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018",
+          "event": "4Dviews launched HOLOSYS, a volumetric capture system sold with software licence and training.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.4dviews.com/about-us",
+            "title": "About us - 4Dviews"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-10-31",
+          "event": "Several operators sold volumetric capture: Microsoft's studios and licensed partners Metastage (Los Angeles) and Dimension (London), with customers such as The New York Times, the British Open and Madonna.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.microsoft.com/source/features/work-life/microsoft-mixed-reality-capture-studios-create-holograms-to-educate-and-entertain/",
+            "title": "Microsoft Mixed Reality Capture Studios create holograms to educate and entertain"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "A pivotal technology for developing XR experiences, volumetric video is the capture of a space, figure, or event in 3D.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-138"
+        },
+        {
+          "year": 2022,
+          "statement": "A pivotal technology for developing XR experiences and environments in the metaverse that emulate real spaces, volumetric video is the capture of a space, figure, or event in 3D.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-169"
+        },
+        {
+          "year": 2023,
+          "statement": "A pivotal technology for generating XR content in the metaverse that emulates real spaces and forms, volumetric video is a method of capturing dynamic environments and figures in 3D.",
+          "verdict": "faded",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-203"
+        },
+        {
+          "year": 2024,
+          "statement": "Volumetric capture and highspeed connectivity are enabling larger-than-life hologram shows, with digital 3D renderings of human and animal performers alike taking over every stage.",
+          "verdict": null,
+          "about": {
+            "title": "The Holographic Live Performance",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-693"
+        }
+      ]
+    },
+    "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6": {
+      "level": 9,
+      "explainer": "hyperspectral-imaging",
+      "explainer_text": {
+        "headline": "Light split into hundreds of narrow bands helps identify what a surface is made of.",
+        "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
+      },
+      "description": [
+        "Hyperspectral imaging combines spectroscopy and digital imaging, capturing a detailed electromagnetic spectrum for every pixel across visible, near-infrared, and shortwave-infrared wavelengths. Because different materials absorb and reflect light uniquely, software can classify minerals, plant stress, plastics, gases, and biological tissues without physical sampling.",
+        "Deployed on Earth-observation satellites, agricultural drones, industrial sorting lines, and clinical instruments, hyperspectral systems are shrinking into compact, lower-cost payloads paired with AI spectral unmixing. Adoption is paced by sensor cost, data volume, and calibration complexity."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "JPL's Airborne Imaging Spectrometer (AIS) first collected data in 1983 (Cuprite, Nevada) and showed minerals can be identified directly from an aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19860002151",
+            "title": "Airborne Imaging Spectrometer (AIS) workshop proceedings overview"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1984-11",
+          "event": "JPL reports the built AIS instrument: 32 cross-track pixels, each in 128 spectral bands (1.2 to 2.4 micrometers), gathering science and engineering data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://repository.exst.jaxa.jp/dspace/handle/a-is/394605",
+            "title": "Airborne imaging spectrometer - A new tool for remote sensing"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1984-03",
+          "event": "Hunter College team evaluates AIS data from an experimental C-130 flight over a naturally vegetated test site, with ground truth.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19850011186",
+            "title": "Preliminary evaluation of the airborne imaging spectrometer for vegetation analysis"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1987",
+          "event": "NASA JPL's AVIRIS, a 224-channel airborne imaging spectrometer (400-2500 nm), first measured spectral images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Airborne_Visible/Infrared_Imaging_Spectrometer",
+            "title": "Airborne Visible/Infrared Imaging Spectrometer"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1989",
+          "event": "ITRES flew and sold the first commercial CASI airborne imaging spectrometer.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.itres.com/?p=10001",
+            "title": "ITRES company history"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01",
+          "event": "Market report on hyperspectral imaging profiles many suppliers (Headwall, Specim, Resonon, Corning, Cubert, Ximea, imec, among others) and sizes the market at USD 301.4 million in 2024.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.researchandmarkets.com/report/hyperspectral-imaging",
+            "title": "Hyperspectral Imaging Market"
+          }
+        }
+      ]
+    },
+    "tech:photogrammetry-capture-rigs-c3f81dc3-d7b9-4bb8-950f-c20e826aa771": {
+      "level": 7,
+      "explainer": "photogrammetry-capture-rigs",
+      "explainer_text": {
+        "headline": "Synchronized cameras surround a real subject and turn it into a game-ready asset.",
+        "caption": "Digital doubles of costumes, sets and props can match the real thing and go into Unreal, Unity or USD pipelines."
+      },
+      "description": [
+        "Photogrammetry capture rigs employ synchronized multi-camera arrays, often numbering in the dozens or hundreds, to scan real-world objects and actors. These systems are designed to capture subjects within a defined scanning volume, generating high-fidelity, game-ready assets. As of mid-2026, the outputs from these rigs are directly compatible with major game engines like Unreal and Unity, as well as USD-based authoring pipelines, streamlining the integration of scanned content into virtual production workflows.",
+        "The significance of these rigs lies in their ability to bridge the gap between the physical and digital realms for media and entertainment. By December 2026, AAA art teams are leveraging these rigs to create digital doubles of costumes, sets, and hero props, ensuring that virtual assets precisely match their real-world counterparts. This direct integration into popular development tools facilitates efficient asset creation and iteration.",
+        "Ongoing innovation is focused on enhancing the accessibility and efficiency of photogrammetry capture. Startups are developing collapsible dome configurations to reduce the physical footprint of rigs and are exploring neural reconstruction techniques to decrease the number of cameras required for a successful scan. These advancements aim to make the technology more versatile and cost-effective, complementing the established adoption by major studios."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1864-08-09",
+          "event": "François Willème patented photosculpture, which was granted as US patent 43,822. In the process, 24 cameras in a ring photograph a subject at the same time, and a pantograph traces the profiles to reproduce the subject in 3D. This is the multi-camera capture-rig idea before digital methods.",
+          "confidence": "low",
+          "source": {
+            "url": "https://historyofinformation.com/detail.php?id=3876",
+            "title": "François Willème Invents Photosculpture: Early 3D Imaging"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995-06",
+          "event": "Carnegie Mellon researchers captured a scene with 10 synchronized cameras in a 5 m dome and built textured 3D meshes from multi-baseline stereo.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/papers/RepVis/RepVis.html",
+            "title": "Virtualized Reality: Concepts and Early Results"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "CMU built the 3D Dome, a 5 m geodesic dome with 51 cameras looking at a common capture volume, used to digitize events for virtualized reality.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
+            "title": "Virtualized Reality history: 3D Dome"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-04",
+          "event": "3Lateral scanned Ninja Theory's actress with a 90-camera rig. The data drove a face rig running in real time in Unreal Engine 4. The scan predates the article.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.fxguide.com/?p=185219",
+            "title": "fxguide: Ninja Theory / 3Lateral Hellblade face scanning (Mike Seymour, 2016-04-24)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017",
+          "event": "Cygames installed an in-house body scanner with 224 cameras and 22 strobes. Its scan studio uses the scanner to make photogrammetry assets for its games.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://speakerdeck.com/cygames/gao-pin-zhi-nahuotogurametoridetawoqu-de-surutamenohadouea-and-sohutoueakai-fa",
+            "title": "高品質なフォトグラメトリデータを取得するためのハードウェア＆ソフトウェア開発"
+          }
+        }
+      ]
+    },
     "tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f": {
       "level": 9,
       "explainer": "lidar",
@@ -5982,6 +6053,151 @@
         }
       ]
     },
+    "tech:ai-biodiversity-monitoring-1b7685fa-8a46-4998-866a-9a869c31f87a": {
+      "level": 7,
+      "explainer": "ai-biodiversity-monitoring",
+      "explainer_text": {
+        "headline": "Machine learning reads field data to identify species and spot threats, beyond the reach of manual surveys.",
+        "caption": "Sound, camera, satellite and eDNA data from remote areas can raise early alerts for illegal logging, poaching or deforestation."
+      },
+      "description": [
+        "Automated ecosystem tracking combines acoustic sensors, camera traps, satellite imagery, and eDNA sampling with machine learning to identify species and assess habitat health. Algorithms process diverse data streams to detect subtle patterns, distinguish thousands of species, and identify environmental threats.",
+        "This technology addresses limitations of manual surveys by providing continuous, automated observation networks for vast and remote areas. It enables rapid alerts for illegal logging, poaching, or deforestation, allowing for timely intervention and reducing ecological damage. Continuous data collection offers new insights into ecosystem dynamics, species population fluctuations, and climate change impacts.",
+        "Early implementations in tropical rainforests and marine protected areas demonstrate effectiveness in tracking endangered species and detecting environmental threats. These AI-powered systems are becoming essential for planetary stewardship, providing early warning capabilities for adaptive management and guiding conservation strategies."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1997-12",
+          "event": "Kogan and Margoliash (Univ. of Chicago) compared dynamic time warping and hidden Markov models for automatic recognition of bird song units in continuous recordings of zebra finches and indigo buntings.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://auditory.org/asamtgs/asa97snd/4pABa/4pABa4.html",
+            "title": "Automated recognition of bird song elements from continuous recordings (ASA 134th Meeting)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2017-03-16",
+          "event": "Norouzzadeh et al. showed deep CNNs identify, count and describe animals in 3.2 million real Snapshot Serengeti camera-trap images (48 species) at over 93.8% accuracy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1703.05830",
+            "title": "Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-07",
+          "event": "Singita Grumeti Fund began operating a TrailGuard AI camera with image recognition at Grumeti Game Reserve, one unit in July 2017, then six more.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.mongabay.com/2018/06/this-tiny-camera-aims-to-catch-poachers-before-they-kill/",
+            "title": "This tiny camera aims to catch poachers before they kill"
+          }
+        }
+      ]
+    },
+    "tech:real-time-tailings-dam-monitoring-e29517dc-34ee-4c3b-910b-7a67db17ae6b": {
+      "level": 7,
+      "explainer": "real-time-tailings-dam-monitoring",
+      "explainer_text": {
+        "headline": "Sensors in and around a tailings dam watch it continuously, not only when someone inspects it.",
+        "caption": "Warning signs can be identified days or weeks ahead, which leaves time for corrective action."
+      },
+      "description": [
+        "Real-time tailings dam monitoring employs integrated sensor networks to continuously track the structural stability of mining waste storage facilities. Subsurface instruments like piezometers and inclinometers, alongside surface technologies such as automated total stations and InSAR, feed data into centralized analytics platforms. These platforms utilize geotechnical models and machine learning to identify patterns indicative of instability, enabling proactive surveillance.",
+        "The mining industry faces increasing pressure to prevent catastrophic tailings failures. Real-time monitoring shifts risk management from reactive inspections to proactive detection, identifying warning signs days or weeks in advance. This is crucial for aging facilities, older construction methods, and seismically active regions, while also aiding regulatory compliance through auditable data and automated alerts.",
+        "Major mining operations are beginning to deploy these systems, with some jurisdictions mandating continuous surveillance for high-consequence facilities. Early deployments demonstrate effectiveness in identifying developing instabilities, allowing for corrective actions before critical conditions arise. Continued AI advancements enhance the ability to distinguish genuine trends from normal variations, making this technology essential for safe tailings management."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2000-03",
+          "event": "Condor Earth Technologies authors presented new GPS software for automated, real-time deformation monitoring of tailings dams, with automatic warning, combining data from many receivers.",
+          "confidence": "low",
+          "source": {
+            "url": "https://damsafety.org/content/precise-automated-monitoring-deformation-dams-using-global-positioning-system-gps",
+            "title": "Precise Automated Monitoring for Deformation of Dams Using the Global Positioning System (GPS)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016",
+          "event": "A wireless low-power real-time system (LS-G6) was installed at the Aguas Teñidas mine tailings dam in Spain, collecting data from 8 piezometers. Earlier installs likely exist but I found none.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://papers.acg.uwa.edu.au/p/1604_47_Abanco/",
+            "title": "Abancó et al., wireless low-power real-time monitoring of tailings dam (APSSIM 2016)"
+          }
+        }
+      ]
+    },
+    "tech:fiber-optic-ground-and-slope-monitoring-69948ea1-28c3-4006-b2c4-d10421364978": {
+      "level": 7,
+      "explainer": "fiber-optic-ground-and-slope-monitoring",
+      "explainer_text": {
+        "headline": "A fiber-optic cable senses the ground along its whole length, not only at separate points.",
+        "caption": "Strain or temperature changes alter the light scattered back, so movement between point sensors can be detected as it happens."
+      },
+      "description": [
+        "This technology leverages fiber-optic cables as continuous sensor arrays, overcoming the limitations of traditional discrete point sensors. By analyzing backscattered light (Brillouin or Rayleigh scattering) which is affected by strain and temperature, minute ground changes can be detected along the entire length of the cable. Current capabilities allow for spatial resolutions as fine as one meter over kilometer-long installations.",
+        "The advantage lies in its ability to provide real-time, uninterrupted data streams, feeding directly into geotechnical analysis platforms. This contrasts with conventional methods that often suffer from sparse sampling or manual data collection, potentially leading to delayed warnings. Recent advancements have extended this to distributed acoustic sensing, enabling the detection of microseismic events and rockfall activity, further enhancing safety and predictive capabilities in mining and heavy industry.",
+        "While the technology is validated in relevant environments, its widespread adoption is still progressing. Challenges may include installation costs, integration with existing infrastructure, and the need for specialized data interpretation expertise. However, its capacity for comprehensive, real-time monitoring makes it increasingly valuable for risk mitigation in geologically active areas."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1988-06-24",
+          "event": "NTT patent (priority 1988-06-24, filed 1989-06-21) describing Brillouin-amplification measurement of the distribution of fibre properties along its length, including stress and temperature. It describes the application and does not report an experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4997277",
+            "title": "US4997277A - Optical fiber evaluation method and system"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1990-01",
+          "event": "NTT Transmission Systems Laboratories reported the first measurement of strain distribution along field-installed optical fibres using Brillouin optical-fibre time-domain analysis (BOTDA).",
+          "confidence": "low",
+          "source": {
+            "url": "https://opg.optica.org/abstract.cfm?URI=OFC-1990-PD15",
+            "title": "First measurement of strain distribution along field-installed optical fibers using Brillouin spectroscopy"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2015-05",
+          "event": "Three-year field monitoring of the Coroglio tuff cliff in Naples with a 30 m BRUsens BOTDA strain cable anchored to rock blocks (May 2015 to May 2018).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8622296/",
+            "title": "Distributed Optical Fiber Sensor Applications in Geotechnical Monitoring"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-01",
+          "event": "BOTDA cable buried 15-20 cm deep on a full-scale slope at Bahcecik, Turkey, monitored January to June 2016; maximum cumulative displacement 0.28 m against 0.25 m from surface topography.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567748/",
+            "title": "Bahcecik slope BOTDA monitoring (PMC12567748)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-06",
+          "event": "Brillouin distributed strain fibre installed along the sidewalls of a railway tunnel on the active Varco d'Izzo earthflow (reference profile 9 June 2016); monitoring campaign continued to at least May 2019.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8587103/",
+            "title": "Long-Term Monitoring of a Tunnel in a Landslide Prone Area by Brillouin-Based Distributed Optical Fiber Sensors"
+          }
+        }
+      ]
+    },
     "tech:mobility-as-a-service-superapps-c9578820-9ccd-46c2-9e71-7d90b705c407": {
       "level": 8,
       "explainer": "mobility-as-a-service-superapps",
@@ -6056,203 +6272,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-397"
-        }
-      ]
-    },
-    "tech:participatory-planning-platforms-9f6c151e-9498-443c-842a-dc4744b05a1b": {
-      "level": 7,
-      "explainer": "participatory-planning-platforms",
-      "explainer_text": {
-        "headline": "Residents can explore a planning proposal online and comment on it, beyond limited public hearings.",
-        "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
-      },
-      "description": [
-        "Participatory Planning Platforms leverage digital tools to democratize urban planning, moving beyond traditional top-down approaches. These platforms integrate interactive visualizations, surveys, and deliberation features, often using GIS and 3D modeling, to allow residents to engage with spatial development proposals. By making planning documents accessible and visual, they facilitate community input, addressing local needs and potential inequalities.",
-        "The value lies in scaling participation beyond limited public hearings. Web and mobile interfaces allow residents to explore proposals, understand trade-offs, and contribute ideas conveniently. Advanced systems connect with urban digital twins for real-time impact analysis, surfacing concerns early. This transparency and documented feedback provide richer data for planners and empower diverse voices.",
-        "Cities are deploying these platforms with varying sophistication, from feedback gathering to comprehensive digital governance. While challenges like digital access and ensuring representative input persist, these tools are crucial for balancing expert knowledge with local wisdom in urban development, fostering socially legitimate and technically sound projects."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1996-07",
-          "event": "The term public participation GIS is coined at NCGIA meetings (Orono workshop, July 1996), formulating GIS use for public participation in planning.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Public_participation_geographic_information_system",
-            "title": "Public participation geographic information system"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1998-06",
-          "event": "University of Leeds puts the web-based Virtual Slaithwaite PPGIS online for a village planning exercise.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ppgis.manchester.ac.uk/projects/slaithwaite",
-            "title": "The Slaithwaite Public Participation Geographical Information System"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2001-12",
-          "event": "Leeds group reports live testing of two web-based public participation GIS systems, one local (Slaithwaite) and one regional, in real participation settings.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ideas.repec.org/a/sae/envirb/v28y2001i6p907-921.html",
-            "title": "Public Participation, GIS, and Cyberdemocracy: Evaluating on-Line Spatial Decision Support Systems"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2016-05",
-          "event": "HafenCity University CityScienceLab and MIT Media Lab run FindingPlaces in Hamburg: residents use an interactive CityScope city model linked to GIS in 34 workshops (May to July 2016, nearly 400 participants) to propose refugee housing sites; 161 sites proposed, 6 recommended for implementation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www-prod.media.mit.edu/projects/finding-places/overview/",
-            "title": "Finding Places — MIT Media Lab project overview"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-01-21",
-          "event": "City of Helsinki runs a Maptionnaire survey to start its Helsinki 2050 master plan; about 4,700 residents place over 33,000 ideas on a city map. Mapita, the company behind the product, was founded in 2011.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.maptionnaire.com/customer-stories/helsinki-community-engagement-tool",
-            "title": "Helsinki community engagement tool (Maptionnaire customer story)"
-          }
-        }
-      ]
-    },
-    "tech:photogrammetry-capture-rigs-c3f81dc3-d7b9-4bb8-950f-c20e826aa771": {
-      "level": 7,
-      "explainer": "photogrammetry-capture-rigs",
-      "explainer_text": {
-        "headline": "Synchronized cameras surround a real subject and turn it into a game-ready asset.",
-        "caption": "Digital doubles of costumes, sets and props can match the real thing and go into Unreal, Unity or USD pipelines."
-      },
-      "description": [
-        "Photogrammetry capture rigs employ synchronized multi-camera arrays, often numbering in the dozens or hundreds, to scan real-world objects and actors. These systems are designed to capture subjects within a defined scanning volume, generating high-fidelity, game-ready assets. As of mid-2026, the outputs from these rigs are directly compatible with major game engines like Unreal and Unity, as well as USD-based authoring pipelines, streamlining the integration of scanned content into virtual production workflows.",
-        "The significance of these rigs lies in their ability to bridge the gap between the physical and digital realms for media and entertainment. By December 2026, AAA art teams are leveraging these rigs to create digital doubles of costumes, sets, and hero props, ensuring that virtual assets precisely match their real-world counterparts. This direct integration into popular development tools facilitates efficient asset creation and iteration.",
-        "Ongoing innovation is focused on enhancing the accessibility and efficiency of photogrammetry capture. Startups are developing collapsible dome configurations to reduce the physical footprint of rigs and are exploring neural reconstruction techniques to decrease the number of cameras required for a successful scan. These advancements aim to make the technology more versatile and cost-effective, complementing the established adoption by major studios."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1864-08-09",
-          "event": "François Willème patented photosculpture, which was granted as US patent 43,822. In the process, 24 cameras in a ring photograph a subject at the same time, and a pantograph traces the profiles to reproduce the subject in 3D. This is the multi-camera capture-rig idea before digital methods.",
-          "confidence": "low",
-          "source": {
-            "url": "https://historyofinformation.com/detail.php?id=3876",
-            "title": "François Willème Invents Photosculpture: Early 3D Imaging"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995-06",
-          "event": "Carnegie Mellon researchers captured a scene with 10 synchronized cameras in a 5 m dome and built textured 3D meshes from multi-baseline stereo.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cs.cmu.edu/~virtualized-reality/papers/RepVis/RepVis.html",
-            "title": "Virtualized Reality: Concepts and Early Results"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1995",
-          "event": "CMU built the 3D Dome, a 5 m geodesic dome with 51 cameras looking at a common capture volume, used to digitize events for virtualized reality.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
-            "title": "Virtualized Reality history: 3D Dome"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2016-04",
-          "event": "3Lateral scanned Ninja Theory's actress with a 90-camera rig. The data drove a face rig running in real time in Unreal Engine 4. The scan predates the article.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.fxguide.com/?p=185219",
-            "title": "fxguide: Ninja Theory / 3Lateral Hellblade face scanning (Mike Seymour, 2016-04-24)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017",
-          "event": "Cygames installed an in-house body scanner with 224 cameras and 22 strobes. Its scan studio uses the scanner to make photogrammetry assets for its games.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://speakerdeck.com/cygames/gao-pin-zhi-nahuotogurametoridetawoqu-de-surutamenohadouea-and-sohutoueakai-fa",
-            "title": "高品質なフォトグラメトリデータを取得するためのハードウェア＆ソフトウェア開発"
-          }
-        }
-      ]
-    },
-    "tech:autonomous-field-robots-9e6c71cf-39d8-42a2-b9b8-9cd4e6449631": {
-      "level": 7,
-      "explainer": "autonomous-field-robotics",
-      "explainer_text": {
-        "headline": "A field robot reads each plant and acts only on the one that needs it.",
-        "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
-      },
-      "description": [
-        "Fleets of lightweight, multi-agent robots navigate fields with high precision, utilizing sensors like multispectral cameras and LIDAR. AI vision models enable them to identify weeds, assess plant health, and perform targeted actions such as micro-fertigation or mechanical harvesting with centimeter accuracy. These platforms are often solar-assisted or battery-swappable, minimizing soil compaction and allowing for continuous, 24/7 operation. Task coordination occurs over mesh networks, enabling efficient swarm behavior.",
-        "The deployment of these robotic swarms enables new agricultural practices. Farmers can precisely spot-treat weeds, apply nutrients on a per-plant basis, and harvest delicate crops with reduced damage. Companies are reporting significant reductions in herbicide use and labor hours, alongside enhanced in-season data collection for field digital twins. Key challenges include ruggedizing sensors for harsh environments, ensuring cybersecurity for fleet operations, and developing accessible financing models for smaller farms.",
-        "Future developments aim to integrate soil-health sensors and variable-depth implements, allowing robots to autonomously close the sensing-to-actuation loop. If these challenges are met, autonomous field robotics could become standard equipment for efficient, labor-light agriculture."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1981-11-20",
-          "event": "Timothy Pryor filed a patent for 'Robot tractors'. Cameras and a microcomputer guide farm machinery along crop rows with no operator, and a remote monitor tracks the tractor. The patent also claims automatic picking.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US4482960A/en",
-            "title": "US4482960A - Robot tractors"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1991-06",
-          "event": "A University of California team (Slaughter et al.) field-tested a robotic cultivator. Camera-based pattern recognition found the plant-row centerline and positioned the tools. Both methods worked in real field conditions at 3 to 5 times normal speed.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US5442552",
-            "title": "US5442552A - Robotic cultivator"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1996",
-          "event": "Silsoe Research Institute publicly demonstrated a vision-guided autonomous vehicle spot-spraying cauliflower plants at Wrest Park.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://silsoeresearch.org.uk/plant-husbandry/nick-tillett.html",
-            "title": "Nick Tillett – Plant Husbandry"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2014,
-          "statement": "Products and services using Robotic farm swarms are generally available around 2027",
-          "verdict": null,
-          "about": {
-            "title": "Robotic farm swarms",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-037"
-        },
-        {
-          "year": 2014,
-          "statement": "Products and services using Agricultural robots are generally available around 2021",
-          "verdict": "hit",
-          "about": {
-            "title": "Agricultural robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
         }
       ]
     },
@@ -6333,8 +6352,257 @@
         }
       ]
     },
-    "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d": {},
-    "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983": {},
-    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {}
+    "tech:synthetic-travel-data-generation-942b3de3-4a5c-478e-8b28-3fd4b0cf29a2": {
+      "level": 8,
+      "explainer": "synthetic-data",
+      "explainer_text": {
+        "headline": "A model learns the patterns in real financial data, then generates new records that belong to no customer.",
+        "caption": "Banks can train fraud detection and work with outside developers without exposing customer data."
+      },
+      "description": [
+        "Synthetic travel data generation employs advanced AI models, such as GANs and diffusion models, to create artificial datasets that replicate the statistical properties of real traveler information. This approach addresses the inherent privacy risks associated with sensitive travel data, such as booking patterns and location histories, by generating data that mirrors authentic distributions and correlations without containing any personally identifiable information.",
+        "This technology offers significant advantages for the travel industry by enabling secure data sharing for analytics and machine learning. Airlines, hotels, and travel platforms can collaborate and innovate without the privacy breaches or regulatory violations associated with using actual customer data. It facilitates more robust demand forecasting, collaborative research, and the development of new systems like recommendation engines and fraud detection, all while adhering to privacy regulations like GDPR and CCPA.",
+        "Early adoption by major booking platforms and hospitality groups demonstrates its practical value, with reported statistical fidelity rates over 90% and provable privacy guarantees. As data privacy concerns grow and regulations tighten, synthetic data generation is becoming essential for data-driven innovation and maintaining customer trust within the tourism sector."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1985-09",
+          "event": "Liew, Choi and Liew described data distortion methods that replace confidential records with data generated from the observed frequency/probability distribution, and reported that the generated data keep accurate statistics while protecting individual privacy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ideas.repec.org/a/bla/jamest/v36y1985i5p322-329.html",
+            "title": "Inference control mechanism for statistical database: Frequency-imposed data distortions"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1993",
+          "event": "Donald Rubin proposed fully synthetic data for privacy-preserving release of Census long-form responses.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Synthetic_data",
+            "title": "Synthetic data"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1997-11-26",
+          "event": "Federal Reserve Board built experimental simulated versions of the 1995 Survey of Consumer Finances by multiple imputation, to test Rubin's idea of releasing only simulated data.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.federalreserve.gov/Pubs/OSS/oss2/papers/expers95.pdf",
+            "title": "Multiple Imputation and Disclosure Protection: The Case of the 1995 Survey of Consumer Finances"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2009",
+          "event": "IAB generated partially synthetic datasets for the German IAB Establishment Panel, with a full synthesis process, disclosure risk evaluation and data utility results: the first implementation outside the US.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://iab.de/en/publications/publication/?id=244791",
+            "title": "Synthetic datasets for the German IAB Establishment Panel"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2010",
+          "event": "US Census Bureau released SIPP Synthetic Beta v5.0 as a public-use synthetic file, accessed by researchers outside secure Census facilities.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.census.gov/programs-surveys/sipp/guidance/sipp-synthetic-beta-data-product.html",
+            "title": "SIPP Synthetic Beta Data Product"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-01",
+          "event": "MOSTLY AI, founded 2017, sold its synthetic data platform to customers including the City of Vienna, Telefonica and Erste Group.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.citi.com/ventures/perspectives/pressrelease/investing-in-mostly-ai.html",
+            "title": "Citi Ventures invests in MOSTLY AI"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "In the wake of privacy scandals, researchers are starting to experiment with synthetic data sets to perform meaningful analyses.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Synthetic Data Sets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-055"
+        },
+        {
+          "year": 2016,
+          "statement": "Synthetic Data Sets",
+          "verdict": "persisted",
+          "about": {
+            "title": "Synthetic Data Sets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-062"
+        },
+        {
+          "year": 2019,
+          "statement": "Synthetic Data Sets",
+          "verdict": "faded",
+          "about": {
+            "title": "Synthetic Data Sets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-168"
+        },
+        {
+          "year": 2019,
+          "statement": "Synthetic Data: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Data",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-015"
+        },
+        {
+          "year": 2021,
+          "statement": "By 2025, synthetic data will reduce personal customer data collection, avoiding 70% of privacy violation sanctions.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic data and privacy",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-strategic-predictions-2021-003"
+        },
+        {
+          "year": 2022,
+          "statement": "Some companies are starting to create and sell synthetic data to avoid these problems",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Data",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-009"
+        },
+        {
+          "year": 2023,
+          "statement": "Artificially generated (or synthetic) data can convincingly represent patient data sets for use in research, training, or other applications.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Synthetic Health Data",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-139"
+        },
+        {
+          "year": 2024,
+          "statement": "Synthetic health data is artificially generated health data that mimics real data properties without privacy risks.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Health Data",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-572"
+        },
+        {
+          "year": 2025,
+          "statement": "Those with access to fresh information—real-time user interactions, proprietary business data, breaking research— have the advantage.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic data for AI training",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2026-007"
+        },
+        {
+          "year": 2025,
+          "statement": "Synthetic health data offers a privacy-preserving alternative to real-world patient data, enabling AI model training, clinical research, and health care innovations without compromising confidentiality.",
+          "verdict": null,
+          "about": {
+            "title": "Synthetic Health Data",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-567"
+        }
+      ]
+    },
+    "tech:disease-detection-ai-e6de6af5-c002-426c-9cd9-cfdef115192a": {
+      "level": 6,
+      "explainer": "disease-detection-ai",
+      "explainer_text": {
+        "headline": "A camera can pick up stress inside a leaf, often before any symptom is visible.",
+        "caption": "A neural network on a phone or field device can flag it offline, with accuracy that depends on local training data."
+      },
+      "description": [
+        "This technology leverages computer vision, primarily convolutional neural networks, to analyze images for crop health issues. Data is sourced from ground-level multispectral cameras, smartphone applications, and aerial drones. By analyzing near-infrared and thermal bands, these systems can detect stress signals like altered chlorophyll fluorescence or leaf temperature changes, often before visible symptoms appear. Edge computing enables real-time, offline analysis on mobile devices and field hardware.",
+        "As of late 2026, the system provides expert-level diagnostics to smallholder farmers and cooperatives, reducing the need for costly agronomist visits or laboratory tests. Smartphone-based disease identification apps are readily available for immediate field diagnosis, and research institutions are actively building regional disease libraries. Model accuracy is contingent on region-specific training data that accounts for local conditions, crop genetics, and disease strains.",
+        "Future advancements are anticipated to integrate plant monitoring with weather forecasts, soil sensor data, and broader surveillance networks to proactively predict and manage disease outbreaks. Continued development in data annotation and model generalization will be key to overcoming current limitations."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1956",
+          "event": "Colwell showed in Hilgardia that photo interpreters can detect cereal disease infection centres (wheat and oat rusts) on aerial photographs early enough for control, and estimate severity from large-scale colour photographs. This is the principle that crop disease can be read from images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://econpapers.repec.org/RePEc:ags:hilgar:381798",
+            "title": "Determining the prevalence of certain cereal crop diseases by means of aerial photography"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2010-07-27",
+          "event": "The Institute of Vegetables and Flowers filed a patent for a machine-vision method and system for real-time diagnosis of vegetable leaf diseases in fields and greenhouses.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/CN102334422A/en",
+            "title": "CN102334422A - Machine vision based real-time diagnosis method and system of vegetable leaf diseases"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2016-04-11",
+          "event": "Mohanty, Hughes and Salathé trained a deep CNN on 54,306 PlantVillage leaf images and classified 14 crops and 26 diseases at 99.35% on held-out data (lab-condition images).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1604.03169",
+            "title": "Using Deep Learning for Image-Based Plant Disease Detection"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2017",
+          "event": "Johannes et al. (Tecnalia, BASF) reported a mobile-capture image diagnosis algorithm for septoria, rust and tan spot of wheat, tested with 7 mobile devices on more than 3500 images from pilot sites in Spain and Germany.",
+          "confidence": "low",
+          "source": {
+            "url": "https://agris.fao.org/search/en/records/65df8f607c7033e84bee1ebd",
+            "title": "Automatic plant disease diagnosis using mobile capture devices, applied on a wheat use case"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2018-05-04",
+          "event": "Cassava disease CNN deployed in a mobile app and tested on images and video of 720 diseased leaflets in a field in Tanzania.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1805.08692",
+            "title": "Assessing a mobile-based deep learning model for plant disease surveillance"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-12-18",
+          "event": "Mrisho et al. evaluated the offline PlantVillage Nuru object-detection app in the field in Tanzania (Mkuranga) and Kenya (Busia) against researchers, extension officers and farmers; Nuru diagnosed cassava CMD and CBSD at 65%, above extension agents (40-58%) and farmers (18-31%).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775399",
+            "title": "Accuracy of a Smartphone-Based Object Detection Model, PlantVillage Nuru, in Identifying the Foliar Symptoms of the Viral Diseases of Cassava–CMD and CBSD"
+          }
+        }
+      ]
+    }
   }
 }
