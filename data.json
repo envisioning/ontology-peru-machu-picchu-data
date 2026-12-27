@@ -697,6 +697,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "Only if the commissioned carrying-capacity study validates the higher ceiling: annual visits hit 1.54M in 2025 with almost zero headroom below the 5,600 peak cap, and SERNANP's 2026–2031 Master Plan now binds biodiversity and visitor-flow indicators into UNESCO reporting.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20250715-unesco-47com",
+        "sig-20260112-carrying-capacity-study",
+        "sig-20260325-master-plan-2026-2031",
+        "sig-20260925-annual-visitors-154m"
+      ],
+      "flip_conditions": [
+        "UNESCO's World Heritage Committee formally accepts Peru's updated carrying-capacity study endorsing the 4,500–5,600 tiered circuit ceiling",
+        "UNESCO mandates a rollback toward the 2015 carrying-capacity baseline or places Machu Picchu on the Danger List"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -709,6 +722,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "The December 2026 delay of Chinchero to H1 2030 buys Peru a crucial 3.5-year runway, but without regional dispersal across the Sacred Valley and SERNANP sanctuary zones, an uncapped airport will still collide with Machu Picchu's fixed citadel ceiling.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261222-chinchero-delayed-2030",
+        "sig-20260407-chinchero-controversy",
+        "sig-20260925-annual-visitors-154m",
+        "sig-20261114-sernanp-promo-rates"
+      ],
+      "flip_conditions": [
+        "Cusco regional authorities and MinCul operationalize multi-site Sacred Valley itineraries and rail capacity that absorb >30% of incremental arrivals without citadel entry",
+        "Chinchero's opening slips further past 2030 or its international flight capacity is capped by environmental rulings"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -721,6 +747,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "The single-track Urubamba corridor remains a single point of failure: after the fatal Dec 2025 head-on crash, Consettur bus blockades, and recurring late-2026 rockslides, safety requires automated rail signaling/dispatch, slope sensors, unified disruption refund rules, and resolved bus-concession governance.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20251231-train-collision",
+        "sig-20250917-consettur-protests",
+        "sig-20261215-rail-corridor-incidents",
+        "sig-20261210-hidroelectrica-still-suspended"
+      ],
+      "flip_conditions": [
+        "Ferrocarril Transandino deploys automated train protection/dispatch and completes a full rainy season with zero collisions or >24h unplanned halts",
+        "A transparent competitive bus-concession award ends Consettur blockade risk along the Hiram Bingham road and rail line"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -733,6 +772,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "Slope hazards now break outside the traditional February rainy window: dry-season August huaicos closed Inca Trail Routes 1–3 and two Puente Ruinas rockslides in five weeks severed Hidroeléctrica rail, forcing a shift to year-round geodynamic monitoring and ravine stabilization.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20260820-incatrail-closure",
+        "sig-20260905-geodynamic-ravine-plan",
+        "sig-20261102-nov-rockslide-km111",
+        "sig-20261208-puente-ruinas-rockslide"
+      ],
+      "flip_conditions": [
+        "MinCul, SERNANP, and INDECI deploy continuous LiDAR/IoT ravine sensors and retaining walls that prevent unscheduled dry-season and November closures",
+        "Recurring km 111+800 slope failures force permanent rerouting or seasonal suspension of the Hidroeléctrica rail corridor"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -745,10 +797,227 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "It curbed automated bot hoarding by slashing the hold window from 3 hours to 15 minutes with immediate payment, but intermittent checkout glitches during the December 15 launch of 2027 tickets show platform stability still pushes frustrated travelers back to agencies and walk-up queues.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261002-bot-crackdown",
+        "sig-20261005-15min-payment-window",
+        "sig-20261215-2027-launch-glitches",
+        "sig-20260928-aguas-calientes-3day-sales"
+      ],
+      "flip_conditions": [
+        "TuBoleto sustains >99.5% checkout uptime during peak 2027 rolling monthly releases with zero documented bot-hoarding waves",
+        "Persistent payment failures force MinCul to revert to longer reservation holds or expand in-person Aguas Calientes quotas"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
+    {
+      "metric": "annual_visitors",
+      "label": "2002",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 457876,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2002-12-31",
+      "source": "https://dialnet.unirioja.es/descarga/articulo/9095470.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2003",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 523808,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2003-12-31",
+      "source": "https://dialnet.unirioja.es/descarga/articulo/9095470.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2004",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 588438,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2004-12-31",
+      "source": "https://dialnet.unirioja.es/descarga/articulo/9095470.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2005",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 679953,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2005-12-31",
+      "source": "https://www.gestiopolis.com/gestion-calidad-la-mejora-los-servicios-turisticos-cusco-peru/",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2006",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 691623,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2006-12-31",
+      "source": "https://www.gestiopolis.com/gestion-calidad-la-mejora-los-servicios-turisticos-cusco-peru/",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2007",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 800158,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2007-12-31",
+      "source": "https://www.gestiopolis.com/gestion-calidad-la-mejora-los-servicios-turisticos-cusco-peru/",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2008",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 858216,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2008-12-31",
+      "source": "https://www.gestiopolis.com/gestion-calidad-la-mejora-los-servicios-turisticos-cusco-peru/",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2009",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 815268,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2009-12-31",
+      "source": "https://www.gestiopolis.com/gestion-calidad-la-mejora-los-servicios-turisticos-cusco-peru/",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2010",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 699831,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2010-12-31",
+      "source": "https://www.gestiopolis.com/gestion-calidad-la-mejora-los-servicios-turisticos-cusco-peru/",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2011",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 971642,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2011-12-31",
+      "source": "https://repositorio.unsaac.edu.pe/bitstreams/0820ed3f-bcd4-478f-81fd-3cf0c540cefa/download",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2012",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 1114434,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2012-12-31",
+      "source": "https://repositorio.unsaac.edu.pe/bitstreams/0820ed3f-bcd4-478f-81fd-3cf0c540cefa/download",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2013",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 1177308,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2013-12-31",
+      "source": "https://repositorio.unsaac.edu.pe/bitstreams/0820ed3f-bcd4-478f-81fd-3cf0c540cefa/download",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2014",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 1141177,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2014-12-31",
+      "source": "https://repositorio.unsaac.edu.pe/bitstreams/0820ed3f-bcd4-478f-81fd-3cf0c540cefa/download",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2015",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 1282515,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2015-12-31",
+      "source": "https://repositorio.unsaac.edu.pe/bitstreams/0820ed3f-bcd4-478f-81fd-3cf0c540cefa/download",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2016",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 1419507,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2016-12-31",
+      "source": "https://repositorio.unsaac.edu.pe/bitstreams/0820ed3f-bcd4-478f-81fd-3cf0c540cefa/download",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2017",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 1411279,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2017-12-31",
+      "source": "https://repositorio.unsaac.edu.pe/bitstreams/0820ed3f-bcd4-478f-81fd-3cf0c540cefa/download",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitors",
+      "label": "2018",
+      "group": "Annual visitors to Machu Picchu",
+      "value": 1574076,
+      "status": "actual",
+      "unit": "visitors",
+      "node_id": "llaqta-citadel",
+      "as_of": "2018-12-31",
+      "source": "https://repositorio.unsaac.edu.pe/bitstreams/0820ed3f-bcd4-478f-81fd-3cf0c540cefa/download",
+      "visibility": "public"
+    },
     {
       "metric": "annual_visitors",
       "label": "2019",
@@ -831,6 +1100,78 @@
       "node_id": "llaqta-citadel",
       "as_of": "2025-12-31",
       "source": "https://roadgenius.com/statistics/tourism/peru/machu-picchu/",
+      "visibility": "public"
+    },
+    {
+      "metric": "chinchero_planned",
+      "label": "Apr 2026 planned",
+      "group": "Chinchero airport terminal completion",
+      "value": 73.28,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "cx-chinchero-airport",
+      "as_of": "2026-04-30",
+      "source": "https://www.machupicchuhelp.com/planning/chinchero-airport/",
+      "visibility": "public"
+    },
+    {
+      "metric": "chinchero_progress",
+      "label": "Jun 2025 actual",
+      "group": "Chinchero airport terminal completion",
+      "value": 31.2,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "cx-chinchero-airport",
+      "as_of": "2025-06-10",
+      "source": "https://andina.pe/ingles/noticia-new-chinchero-international-airport-reaches-312-construction-progress-1028455.aspx",
+      "visibility": "public"
+    },
+    {
+      "metric": "chinchero_progress",
+      "label": "Apr 2026 actual",
+      "group": "Chinchero airport terminal completion",
+      "value": 38.82,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "cx-chinchero-airport",
+      "as_of": "2026-04-30",
+      "source": "https://www.machupicchuhelp.com/planning/chinchero-airport/",
+      "visibility": "public"
+    },
+    {
+      "metric": "daily_cap_peak",
+      "label": "High-season daily cap",
+      "group": "Daily visitor capacity caps",
+      "value": 5600,
+      "status": "actual",
+      "unit": "visitors/day",
+      "node_id": "timed-circuit-tickets",
+      "as_of": "2026-06-19",
+      "source": "https://andina.pe/ingles/noticia-planning-to-visit-machu-picchu-in-2026-check-out-new-ticket-rates-and-visitor-limits-1050546.aspx",
+      "visibility": "public"
+    },
+    {
+      "metric": "daily_cap_standard",
+      "label": "Standard season daily cap",
+      "group": "Daily visitor capacity caps",
+      "value": 4500,
+      "status": "actual",
+      "unit": "visitors/day",
+      "node_id": "timed-circuit-tickets",
+      "as_of": "2026-01-01",
+      "source": "https://andina.pe/ingles/noticia-planning-to-visit-machu-picchu-in-2026-check-out-new-ticket-rates-and-visitor-limits-1050546.aspx",
+      "visibility": "public"
+    },
+    {
+      "metric": "daily_walkup_quota",
+      "label": "Aguas Calientes walk-up quota",
+      "group": "Daily visitor capacity caps",
+      "value": 1000,
+      "status": "actual",
+      "unit": "visitors/day",
+      "node_id": "aguas-calientes-box-office",
+      "as_of": "2026-05-07",
+      "source": "https://incatrailreservations.com/news/machu-picchu-advance-in-person-ticket-purchase-2026/",
       "visibility": "public"
     },
     {
@@ -918,75 +1259,135 @@
       "visibility": "public"
     },
     {
-      "metric": "daily_cap_standard",
-      "label": "Standard season daily cap",
-      "group": "Daily visitor capacity caps",
-      "value": 4500,
+      "metric": "annual_overnight_stays",
+      "label": "2015",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 4794763,
       "status": "actual",
-      "unit": "visitors/day",
-      "node_id": "timed-circuit-tickets",
-      "as_of": "2026-01-01",
-      "source": "https://andina.pe/ingles/noticia-planning-to-visit-machu-picchu-in-2026-check-out-new-ticket-rates-and-visitor-limits-1050546.aspx",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2015-12-31",
+      "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/RD15996DA/html",
       "visibility": "public"
     },
     {
-      "metric": "daily_cap_peak",
-      "label": "High-season daily cap",
-      "group": "Daily visitor capacity caps",
-      "value": 5600,
+      "metric": "annual_overnight_stays",
+      "label": "2016",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 5090318,
       "status": "actual",
-      "unit": "visitors/day",
-      "node_id": "timed-circuit-tickets",
-      "as_of": "2026-06-19",
-      "source": "https://andina.pe/ingles/noticia-planning-to-visit-machu-picchu-in-2026-check-out-new-ticket-rates-and-visitor-limits-1050546.aspx",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2016-12-31",
+      "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/RD15996DA/html",
       "visibility": "public"
     },
     {
-      "metric": "daily_walkup_quota",
-      "label": "Aguas Calientes walk-up quota",
-      "group": "Daily visitor capacity caps",
-      "value": 1000,
+      "metric": "annual_overnight_stays",
+      "label": "2017",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 5162945,
       "status": "actual",
-      "unit": "visitors/day",
-      "node_id": "aguas-calientes-box-office",
-      "as_of": "2026-05-07",
-      "source": "https://incatrailreservations.com/news/machu-picchu-advance-in-person-ticket-purchase-2026/",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2017-12-31",
+      "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/RD15996DA/html",
       "visibility": "public"
     },
     {
-      "metric": "chinchero_progress",
-      "label": "Jun 2025 actual",
-      "group": "Chinchero airport terminal completion",
-      "value": 31.2,
+      "metric": "annual_overnight_stays",
+      "label": "2018",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 5618696,
       "status": "actual",
-      "unit": "percent",
-      "node_id": "cx-chinchero-airport",
-      "as_of": "2025-06-10",
-      "source": "https://andina.pe/ingles/noticia-new-chinchero-international-airport-reaches-312-construction-progress-1028455.aspx",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2018-12-31",
+      "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/RD15996DA/html",
       "visibility": "public"
     },
     {
-      "metric": "chinchero_progress",
-      "label": "Apr 2026 actual",
-      "group": "Chinchero airport terminal completion",
-      "value": 38.82,
+      "metric": "annual_overnight_stays",
+      "label": "2019",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 5717581,
       "status": "actual",
-      "unit": "percent",
-      "node_id": "cx-chinchero-airport",
-      "as_of": "2026-04-30",
-      "source": "https://www.machupicchuhelp.com/planning/chinchero-airport/",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2019-12-31",
+      "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/RD15996DA/html",
       "visibility": "public"
     },
     {
-      "metric": "chinchero_planned",
-      "label": "Apr 2026 planned",
-      "group": "Chinchero airport terminal completion",
-      "value": 73.28,
+      "metric": "annual_overnight_stays",
+      "label": "2020",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 1742209,
       "status": "actual",
-      "unit": "percent",
-      "node_id": "cx-chinchero-airport",
-      "as_of": "2026-04-30",
-      "source": "https://www.machupicchuhelp.com/planning/chinchero-airport/",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2020-12-31",
+      "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/RD15996DA/html",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_overnight_stays",
+      "label": "2021",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 2478706,
+      "status": "actual",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2021-12-31",
+      "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/RD15996DA/html",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_overnight_stays",
+      "label": "2022",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 4539103,
+      "status": "actual",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2022-12-31",
+      "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/RD15996DA/html",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_overnight_stays",
+      "label": "2023",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 5128342,
+      "status": "actual",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2023-12-31",
+      "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/RD15996DA/html",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_overnight_stays",
+      "label": "2024",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 5675177,
+      "status": "actual",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2024-12-31",
+      "source": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/RD15996DA/html",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_overnight_stays",
+      "label": "2025",
+      "group": "Annual hotel overnight stays in Cusco region (MINCETUR)",
+      "value": 6307399,
+      "status": "actual",
+      "unit": "nights",
+      "node_id": "llaqta-citadel",
+      "as_of": "2025-12-31",
+      "source": "https://www.gob.pe/mincetur",
       "visibility": "public"
     }
   ],
@@ -2867,7 +3268,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-25T23:32:02.995Z",
+  "built_at": "2026-12-26T19:21:10.285Z",
   "implications": [
     {
       "id": "imp-2026-caps-rates",
@@ -2906,6 +3307,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Eliminates unpaid bot-hoarding of prime slots while forcing tour operators and travelers to commit immediately with passport details.",
+      "belief_delta": "Previously assumed automated Circuit 2 hoarding was an unavoidable byproduct of online sales; abolishing unpaid reservations proves structural rule changes can reclaim inventory for genuine travelers.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3071,6 +3473,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Eliminating three-hour unpaid holds curbs automated hoarding of Circuit 2 slots, returning inventory to genuine travelers while forcing Cusco agencies to pre-fund purchases.",
+      "belief_delta": "Previously assumed progressive payment reminders could deter ticket scalpers; cutting unpaid holds from three hours to 15 minutes forces immediate pre-funded commitment across Cusco agencies.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3098,6 +3501,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Landslide disruption beginning in early November compresses the reliable operating window of the Urubamba rail corridor well before peak February rains.",
+      "belief_delta": "Previously assumed landslide rail halts were confined to the February rainy peak; an early November closure compresses the reliable operating calendar by nearly three months.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3111,6 +3515,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Waiving the SERNANP conservation fee during the rainy shoulder season stimulates domestic and inbound demand after a 6.3% Jan–Jul 2026 dip while keeping citadel caps intact.",
+      "belief_delta": "Previously assumed demand management focused exclusively on capping peak crowds; waiving SERNANP's conservation fee shows authorities now actively stimulate rainy shoulder-season visits after a 6.3% H1 dip.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3125,6 +3530,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Two closures at the exact same kilometre marker within five weeks signal acute geotechnical instability requiring continuous LiDAR and slope-sensor monitoring.",
+      "belief_delta": "Previously assumed the November rockslide at km 111+800 was a one-off clearance event; a second failure at the exact same marker within five weeks signals chronic geotechnical instability.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3139,6 +3545,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Suspending local trains 71/72 and 21/22 isolates down-valley communities and forces all rail traffic onto the single Ollantaytambo corridor.",
+      "belief_delta": "Previously assumed Hidroeléctrica rockslide closures were brief 48-hour clearings; an indefinite suspension cuts off down-valley communities and concentrates all traffic onto Ollantaytambo.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3153,6 +3560,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Splitting 2027 inventory into daily half-month drops spreads booking spikes across ten days while locking in predictable forward demand for Cusco tour operators.",
+      "belief_delta": "Previously assumed full-year ticket openings inevitably crashed checkout servers; splitting 2027 inventory into phased daily half-month drops establishes a repeatable load-leveling protocol.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3167,6 +3575,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Because train tickets, citadel slots, and Inca Trail permits follow separate refund rules, every Urubamba rail halt strands passengers and creates acute friction in Aguas Calientes.",
+      "belief_delta": "Previously assumed Urubamba rail incidents were isolated weather events; the 2026 incident log reveals systemic single-track vulnerability compounded by unaligned train and citadel refund rules.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3181,6 +3590,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Intermittent checkout errors during high-concurrency releases push frustrated visitors back toward local agencies or Aguas Calientes walk-up queues.",
+      "belief_delta": "Previously assumed eliminating unpaid holds had resolved TuBoleto's booking bottlenecks; December 15 checkout glitches prove payment-gateway reliability is now the primary friction point.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3195,6 +3605,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Slipping Chinchero to 2030 postpones the projected Sacred Valley arrival surge, giving MinCul and UNESCO a longer runway to enforce the 2026–2031 Master Plan.",
+      "belief_delta": "Previously assumed Chinchero Airport would flood the Sacred Valley with arrivals by 2027–2028; slipping completion to H1 2030 buys MinCul and UNESCO a multi-year window to enforce dispersal.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3208,6 +3619,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Transitioning to rolling 2027 releases with higher January 1 fees concentrates booking surges on TuBoleto and raises stakes for transparent payment reliability.",
+      "belief_delta": "Previously assumed 2027 ticketing would follow a single annual release at flat fees; rolling releases paired with January 1 fee hikes concentrate demand spikes on TuBoleto's payment stack.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3221,6 +3633,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Reaffirms continuous year-round operations under tightened circuit rules, countering misinformation that can distort seasonal booking demand.",
+      "belief_delta": "Previously assumed recurring rail halts and rockslides might trigger a precautionary citadel shutdown; reaffirming continuous year-round operations clarifies that access disruptions remain corridor-level rather than site-wide.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -3274,7 +3687,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:peru-machu-picchu",
-    "checked_at": "2026-12-25T23:32:02.929Z",
+    "checked_at": "2026-12-26T19:21:10.215Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -3381,26 +3794,8 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "monthly_visitors_2026",
-        "message": "Measure 'Jul 2026' (monthly_visitors_2026) is stale (> 14 days since 2026-07-31)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "daily_cap_standard",
-        "message": "Measure 'Standard season daily cap' (daily_cap_standard) is stale (> 14 days since 2026-01-01)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "daily_cap_peak",
-        "message": "Measure 'High-season daily cap' (daily_cap_peak) is stale (> 14 days since 2026-06-19)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "daily_walkup_quota",
-        "message": "Measure 'Aguas Calientes walk-up quota' (daily_walkup_quota) is stale (> 14 days since 2026-05-07)."
+        "entity_id": "chinchero_planned",
+        "message": "Measure 'Apr 2026 planned' (chinchero_planned) is stale (> 14 days since 2026-04-30)."
       },
       {
         "kind": "stale_measure",
@@ -3411,8 +3806,32 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "chinchero_planned",
-        "message": "Measure 'Apr 2026 planned' (chinchero_planned) is stale (> 14 days since 2026-04-30)."
+        "entity_id": "daily_cap_peak",
+        "message": "Measure 'High-season daily cap' (daily_cap_peak) is stale (> 14 days since 2026-06-19)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "daily_cap_standard",
+        "message": "Measure 'Standard season daily cap' (daily_cap_standard) is stale (> 14 days since 2026-01-01)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "daily_walkup_quota",
+        "message": "Measure 'Aguas Calientes walk-up quota' (daily_walkup_quota) is stale (> 14 days since 2026-05-07)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "monthly_visitors_2026",
+        "message": "Measure 'Jul 2026' (monthly_visitors_2026) is stale (> 14 days since 2026-07-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "annual_overnight_stays",
+        "message": "Measure '2025' (annual_overnight_stays) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -3421,6 +3840,44 @@
     "issues": []
   },
   "edition": "public",
+  "compare_family": "Places with limits",
+  "compare_peers": [
+    {
+      "slug": "jordan-petra",
+      "name": "Petra Region",
+      "country": "Jordan",
+      "href": "/compare/peru-machu-picchu/jordan-petra",
+      "brief_href": "/compare/peru-machu-picchu/jordan-petra/brief"
+    },
+    {
+      "slug": "italy-venice",
+      "name": "City of Venice & Venetian Lagoon",
+      "country": "Italy",
+      "href": "/compare/peru-machu-picchu/italy-venice",
+      "brief_href": "/compare/peru-machu-picchu/italy-venice/brief"
+    },
+    {
+      "slug": "spain-barcelona",
+      "name": "City of Barcelona",
+      "country": "Spain",
+      "href": "/compare/peru-machu-picchu/spain-barcelona",
+      "brief_href": "/compare/peru-machu-picchu/spain-barcelona/brief"
+    },
+    {
+      "slug": "japan-kyoto",
+      "name": "City of Kyoto",
+      "country": "Japan",
+      "href": "/compare/peru-machu-picchu/japan-kyoto",
+      "brief_href": "/compare/peru-machu-picchu/japan-kyoto/brief"
+    },
+    {
+      "slug": "saudi-red-sea",
+      "name": "Red Sea Global: The Red Sea and AMAALA",
+      "country": "Saudi Arabia",
+      "href": "/compare/peru-machu-picchu/saudi-red-sea",
+      "brief_href": "/compare/peru-machu-picchu/saudi-red-sea/brief"
+    }
+  ],
   "research": {
     "tech:floating-homes-for-climate-adaptation-b9dd4261-0b12-4b5d-9032-5978aaf93f0a": {
       "level": 8,
@@ -3960,6 +4417,80 @@
         }
       ]
     },
+    "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6": {
+      "level": 9,
+      "explainer": "hyperspectral-imaging",
+      "explainer_text": {
+        "headline": "Light split into hundreds of narrow bands helps identify what a surface is made of.",
+        "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
+      },
+      "description": [
+        "Hyperspectral imaging combines spectroscopy and digital imaging, capturing a detailed electromagnetic spectrum for every pixel across visible, near-infrared, and shortwave-infrared wavelengths. Because different materials absorb and reflect light uniquely, software can classify minerals, plant stress, plastics, gases, and biological tissues without physical sampling.",
+        "Deployed on Earth-observation satellites, agricultural drones, industrial sorting lines, and clinical instruments, hyperspectral systems are shrinking into compact, lower-cost payloads paired with AI spectral unmixing. Adoption is paced by sensor cost, data volume, and calibration complexity."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "JPL's Airborne Imaging Spectrometer (AIS) first collected data in 1983 (Cuprite, Nevada) and showed minerals can be identified directly from an aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19860002151",
+            "title": "Airborne Imaging Spectrometer (AIS) workshop proceedings overview"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1984-11",
+          "event": "JPL reports the built AIS instrument: 32 cross-track pixels, each in 128 spectral bands (1.2 to 2.4 micrometers), gathering science and engineering data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://repository.exst.jaxa.jp/dspace/handle/a-is/394605",
+            "title": "Airborne imaging spectrometer - A new tool for remote sensing"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1984-03",
+          "event": "Hunter College team evaluates AIS data from an experimental C-130 flight over a naturally vegetated test site, with ground truth.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19850011186",
+            "title": "Preliminary evaluation of the airborne imaging spectrometer for vegetation analysis"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1987",
+          "event": "NASA JPL's AVIRIS, a 224-channel airborne imaging spectrometer (400-2500 nm), first measured spectral images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Airborne_Visible/Infrared_Imaging_Spectrometer",
+            "title": "Airborne Visible/Infrared Imaging Spectrometer"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1989",
+          "event": "ITRES flew and sold the first commercial CASI airborne imaging spectrometer.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.itres.com/?p=10001",
+            "title": "ITRES company history"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01",
+          "event": "Market report on hyperspectral imaging profiles many suppliers (Headwall, Specim, Resonon, Corning, Cubert, Ximea, imec, among others) and sizes the market at USD 301.4 million in 2024.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.researchandmarkets.com/report/hyperspectral-imaging",
+            "title": "Hyperspectral Imaging Market"
+          }
+        }
+      ]
+    },
     "tech:ar-urban-planning-28548c53-b47e-48e3-86cb-8f16dd7a69eb": {
       "level": 5,
       "explainer": "ar-urban-planning",
@@ -4337,6 +4868,115 @@
             "title": "New MIT web site encourages neighborliness"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "What are the next generation of tools and platforms that are built to serve consumers, community builders, and creators in the post-Covid, hybrid world?",
+          "verdict": "faded",
+          "about": {
+            "title": "Online third places (community platforms)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2023-004"
+        }
+      ]
+    },
+    "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905": {
+      "level": 9,
+      "explainer": "volumetric-capture-studios",
+      "explainer_text": {
+        "headline": "A ring of calibrated cameras turns a performance into a 3D actor that can be viewed from any side.",
+        "caption": "Games and XR can reuse the captured actor without bespoke CGI, though cost per minute and data volumes remain high."
+      },
+      "description": [
+        "Multi-camera rigs surround performers with hundreds of calibrated RGB and depth cameras, synchronized lighting, and high-bandwidth recorders. This allows for the reconstruction of every pose, cloth fold, and facial nuance as a watertight 3D asset. Reconstruction pipelines stitch these feeds into voxel grids or Gaussian splats, retarget them onto rigs, and export USD or Unreal-ready sequences. Some studios also capture IMU data and audio, creating fully immersive performances ready for VR or AR playback.",
+        "AAA game teams utilize volumetric libraries for lifelike background actors, while sports broadcasters integrate volumetric athletes into mixed-reality desk shows. Live-service titles can feature \"digital cameos\" from musicians or influencers without bespoke CGI, and filmmaking workflows can reuse captured stunts across sequels. Shared capture hubs also enable micro-studios to rent time for producing cinematic cutscenes.",
+        "The technology is TRL 7, with commercial operators like Metastage, 8i, and Microsoft Mixed Reality Capture. However, cost per minute and data volumes remain high. Standards efforts within MPEG's V3C and Apple/Adobe's Reality codecs aim to make volumetric assets streamable over consumer networks, while cloud reconstruction reduces turnaround times. As capture trucks, pop-up domes, and affordable sensor kits proliferate, volumetric performances are expected to become more accessible."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "CMU built the 3D Dome, a geodesic dome with 51 cameras, as a lab rig for reconstructing 3D scenes of real events.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
+            "title": "Virtualized Reality history"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2010",
+          "event": "4DViews set up a volumetric video recording studio in Tokyo for Crescent Inc.'s DigiCast studio, an early commercial installation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.4dviews.com/about-us",
+            "title": "About us - 4Dviews"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018",
+          "event": "4Dviews launched HOLOSYS, a volumetric capture system sold with software licence and training.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.4dviews.com/about-us",
+            "title": "About us - 4Dviews"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-10-31",
+          "event": "Several operators sold volumetric capture: Microsoft's studios and licensed partners Metastage (Los Angeles) and Dimension (London), with customers such as The New York Times, the British Open and Madonna.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.microsoft.com/source/features/work-life/microsoft-mixed-reality-capture-studios-create-holograms-to-educate-and-entertain/",
+            "title": "Microsoft Mixed Reality Capture Studios create holograms to educate and entertain"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "A pivotal technology for developing XR experiences, volumetric video is the capture of a space, figure, or event in 3D.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-138"
+        },
+        {
+          "year": 2022,
+          "statement": "A pivotal technology for developing XR experiences and environments in the metaverse that emulate real spaces, volumetric video is the capture of a space, figure, or event in 3D.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-169"
+        },
+        {
+          "year": 2023,
+          "statement": "A pivotal technology for generating XR content in the metaverse that emulates real spaces and forms, volumetric video is a method of capturing dynamic environments and figures in 3D.",
+          "verdict": "faded",
+          "about": {
+            "title": "Volumetric Video",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-203"
+        },
+        {
+          "year": 2024,
+          "statement": "Volumetric capture and highspeed connectivity are enabling larger-than-life hologram shows, with digital 3D renderings of human and animal performers alike taking over every stage.",
+          "verdict": null,
+          "about": {
+            "title": "The Holographic Live Performance",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-693"
+        }
       ]
     },
     "tech:digital-destination-twins-231f2626-f5ba-4446-a903-7fd4b24109a3": {
@@ -4648,6 +5288,108 @@
             "title": "New AI technology for major events"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2013,
+          "statement": "Affective Computing: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-010"
+        },
+        {
+          "year": 2014,
+          "statement": "Affective Computing: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2014-014"
+        },
+        {
+          "year": 2015,
+          "statement": "Affective Computing: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2015-012"
+        },
+        {
+          "year": 2016,
+          "statement": "Affective Computing: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2016-017"
+        },
+        {
+          "year": 2019,
+          "statement": "Emotion AI: innovation trigger, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-012"
+        },
+        {
+          "year": 2020,
+          "statement": "In the coming months, more companies will ramp up their responses to a growing yet largely unmet demand for technology to better understand humans and to respond to us more appropriately.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-004"
+        },
+        {
+          "year": 2020,
+          "statement": "Affective computing is an interdisciplinary field spanning computer science, psychology, neurobiology and cognitive science.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-098"
+        },
+        {
+          "year": 2021,
+          "statement": "Affective computing is an interdisciplinary field spanning computer science, psychology, neurobiology, and cognitive science, and it intersects directly with AI.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-109"
+        },
+        {
+          "year": 2022,
+          "statement": "During the next decade, affective computing will continue to morph and grow as innovators train machines, through next-generation deep learning techniques, to both recognize and emulate human traits",
+          "verdict": "faded",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2022-008"
+        },
+        {
+          "year": 2022,
+          "statement": "Affective computing is an interdisciplinary field spanning computer science, psychology, neurobiology, and cognitive science, and it intersects directly with AI.",
+          "verdict": "faded",
+          "about": {
+            "title": "Affective Computing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-115"
+        }
       ]
     },
     "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
@@ -4843,6 +5585,194 @@
             "title": "Guidance for Soil Moisture Sensor Selection: Market Analysis and Decision-Making Strategies"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2003,
+          "statement": "Low-power wireless sensor networks are spearheading what the future of computing is going to look like.",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2003-001"
+        },
+        {
+          "year": 2004,
+          "statement": "Mesh Networks — Sensor: trough, plateau in 5-10 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2004-025"
+        },
+        {
+          "year": 2005,
+          "statement": "Mesh Network-Sensors: phase not stated, plateau in 2-5 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2005-028"
+        },
+        {
+          "year": 2006,
+          "statement": "Mesh Networks; Sensors: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2006-028"
+        },
+        {
+          "year": 2007,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2007-015"
+        },
+        {
+          "year": 2009,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2009-019"
+        },
+        {
+          "year": 2010,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2010-024"
+        },
+        {
+          "year": 2011,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2011-030"
+        },
+        {
+          "year": 2012,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2012-034"
+        },
+        {
+          "year": 2013,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-032"
+        }
+      ]
+    },
+    "tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f": {
+      "level": 9,
+      "explainer": "lidar",
+      "explainer_text": {
+        "headline": "LiDAR times a laser pulse out and back, and turns each echo into a measured point.",
+        "caption": "A scanner steers rapid pulses across the surfaces in view, and the points build a precise 3D model."
+      },
+      "description": [
+        "LiDAR (Light Detection and Ranging) measures the travel time or phase shift of reflected laser light to build real-time, high-resolution three-dimensional maps of objects and terrain. Architectures span spinning mechanical units, MEMS mirrors, optical phased arrays, and coherent FMCW systems that also measure target velocity.",
+        "Used across autonomous vehicles, aerial forestry and topographic mapping, urban digital twins, archaeology, and consumer smartphones, LiDAR has fallen sharply in size and cost through silicon integration. Remaining trade-offs involve weather attenuation, eye-safe power limits, and competition from camera-only vision stacks."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1930",
+          "event": "E. H. Synge proposes probing the upper atmosphere with a powerful searchlight beam and measuring the scattered light, the origin of the lidar idea.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Atmospheric_lidar",
+            "title": "Atmospheric lidar"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1961",
+          "event": "Hughes Aircraft builds Colidar (coherent light detecting and ranging), the first lidar-like laser ranging system, for satellite tracking.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Lidar",
+            "title": "Lidar"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1964-10-31",
+          "event": "NASA Goddard laser tracks Explorer 22 on the night of 31 October 1964, the first laser tracking of a satellite, with about 3 m range accuracy.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.nasa.gov/history/how-satellite-laser-ranging-got-its-start-50-years-ago/",
+            "title": "How Satellite Laser Ranging Got Its Start 50 Years Ago"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1971",
+          "event": "Apollo 15 flies a laser altimeter in lunar orbit; it measures slant range to the Moon's surface to +/-2 m during the mission.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://klabs.org/images/lola/apollo/apollo_15_laser_altimeter.htm",
+            "title": "Apollo 15 Laser Altimeter"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1985",
+          "event": "Optech delivers the Larsen-500 airborne scanning bathymetric lidar to the Canadian Hydrographic Service; the service later published the first chart based on lidar bathymetry.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/when-lasers-took-to-the-air-to-measure-the-earth",
+            "title": "When Lasers Took to the Air to Measure the Earth"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024",
+          "event": "Over 1.6 million automotive lidar units shipped in 2024 by several suppliers, alongside long-established airborne and terrestrial survey lidar from other makers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.edge-ai-vision.com/2025/06/china-takes-the-lead-in-automotive-lidar-a-market-set-to-quadruple-by-2030/",
+            "title": "China Takes the Lead in Automotive LiDAR"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "LIDAR - Light Detection and Ranging reaches widespread global use around 2026",
+          "verdict": null,
+          "about": {
+            "title": "LIDAR - Light Detection and Ranging",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-113"
+        }
       ]
     },
     "tech:machine-learning-weather-forecasting-64abe7ee-244a-4805-8ca6-0f4cb27a78ca": {
@@ -4917,6 +5847,18 @@
             "url": "https://www.ecmwf.int/en/forecasts/dataset/aifs-machine-learning-data",
             "title": "AIFS machine learning data"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Big data and artificial intelligence are producing ultra-accurate forecasts that will make it feasible to integrate much more renewable energy into the grid.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Wind and Solar Power",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2014-010"
         }
       ]
     },
@@ -5058,6 +6000,71 @@
           "source": {
             "url": "https://www.maptionnaire.com/customer-stories/helsinki-community-engagement-tool",
             "title": "Helsinki community engagement tool (Maptionnaire customer story)"
+          }
+        }
+      ]
+    },
+    "tech:photogrammetry-capture-rigs-c3f81dc3-d7b9-4bb8-950f-c20e826aa771": {
+      "level": 7,
+      "explainer": "photogrammetry-capture-rigs",
+      "explainer_text": {
+        "headline": "Synchronized cameras surround a real subject and turn it into a game-ready asset.",
+        "caption": "Digital doubles of costumes, sets and props can match the real thing and go into Unreal, Unity or USD pipelines."
+      },
+      "description": [
+        "Photogrammetry capture rigs employ synchronized multi-camera arrays, often numbering in the dozens or hundreds, to scan real-world objects and actors. These systems are designed to capture subjects within a defined scanning volume, generating high-fidelity, game-ready assets. As of mid-2026, the outputs from these rigs are directly compatible with major game engines like Unreal and Unity, as well as USD-based authoring pipelines, streamlining the integration of scanned content into virtual production workflows.",
+        "The significance of these rigs lies in their ability to bridge the gap between the physical and digital realms for media and entertainment. By December 2026, AAA art teams are leveraging these rigs to create digital doubles of costumes, sets, and hero props, ensuring that virtual assets precisely match their real-world counterparts. This direct integration into popular development tools facilitates efficient asset creation and iteration.",
+        "Ongoing innovation is focused on enhancing the accessibility and efficiency of photogrammetry capture. Startups are developing collapsible dome configurations to reduce the physical footprint of rigs and are exploring neural reconstruction techniques to decrease the number of cameras required for a successful scan. These advancements aim to make the technology more versatile and cost-effective, complementing the established adoption by major studios."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1864-08-09",
+          "event": "François Willème patented photosculpture, which was granted as US patent 43,822. In the process, 24 cameras in a ring photograph a subject at the same time, and a pantograph traces the profiles to reproduce the subject in 3D. This is the multi-camera capture-rig idea before digital methods.",
+          "confidence": "low",
+          "source": {
+            "url": "https://historyofinformation.com/detail.php?id=3876",
+            "title": "François Willème Invents Photosculpture: Early 3D Imaging"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995-06",
+          "event": "Carnegie Mellon researchers captured a scene with 10 synchronized cameras in a 5 m dome and built textured 3D meshes from multi-baseline stereo.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/papers/RepVis/RepVis.html",
+            "title": "Virtualized Reality: Concepts and Early Results"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "CMU built the 3D Dome, a 5 m geodesic dome with 51 cameras looking at a common capture volume, used to digitize events for virtualized reality.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
+            "title": "Virtualized Reality history: 3D Dome"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-04",
+          "event": "3Lateral scanned Ninja Theory's actress with a 90-camera rig. The data drove a face rig running in real time in Unreal Engine 4. The scan predates the article.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.fxguide.com/?p=185219",
+            "title": "fxguide: Ninja Theory / 3Lateral Hellblade face scanning (Mike Seymour, 2016-04-24)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017",
+          "event": "Cygames installed an in-house body scanner with 224 cameras and 22 strobes. Its scan studio uses the scanner to make photogrammetry assets for its games.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://speakerdeck.com/cygames/gao-pin-zhi-nahuotogurametoridetawoqu-de-surutamenohadouea-and-sohutoueakai-fa",
+            "title": "高品質なフォトグラメトリデータを取得するためのハードウェア＆ソフトウェア開発"
           }
         }
       ]
@@ -5209,81 +6216,6 @@
     "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d": {},
     "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983": {},
     "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
-    "tech:hyperspectral-imaging-de97248e-f2dd-45a0-a325-ef290d1b54e6": {
-      "level": 9,
-      "explainer": "hyperspectral-imaging",
-      "explainer_text": {
-        "headline": "Light split into hundreds of narrow bands helps identify what a surface is made of.",
-        "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
-      },
-      "description": [
-        "Hyperspectral imaging (HSI) offers detailed analysis of urban environments by capturing light across hundreds of narrow spectral bands, far exceeding traditional RGB sensors. This allows for precise identification of materials, detection of chemical compositions, and assessment of physical properties, crucial for effective urban resource management and infrastructure maintenance.",
-        "This technology is now deployed commercially, with sensors integrated into satellites, drones, and ground-based platforms. Processed HSI data generates detailed maps and reports for city planners, environmental agencies, and infrastructure managers, enabling real-time monitoring and rapid response to issues like pollution, vegetation health, and early signs of structural wear. Its application extends to disaster response for damage assessment and urban planning for sustainable development.",
-        "While HSI provides unparalleled accuracy and efficiency, its widespread adoption is still influenced by data processing complexity and sensor cost. However, its proven utility in enhancing decision-making for environmental sustainability, infrastructure resilience, and public safety solidifies its commercial readiness."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1983",
-          "event": "JPL's Airborne Imaging Spectrometer (AIS) first collected data in 1983 (Cuprite, Nevada) and showed minerals can be identified directly from an aircraft.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19860002151",
-            "title": "Airborne Imaging Spectrometer (AIS) workshop proceedings overview"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1984-11",
-          "event": "JPL reports the built AIS instrument: 32 cross-track pixels, each in 128 spectral bands (1.2 to 2.4 micrometers), gathering science and engineering data.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://repository.exst.jaxa.jp/dspace/handle/a-is/394605",
-            "title": "Airborne imaging spectrometer - A new tool for remote sensing"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1984-03",
-          "event": "Hunter College team evaluates AIS data from an experimental C-130 flight over a naturally vegetated test site, with ground truth.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19850011186",
-            "title": "Preliminary evaluation of the airborne imaging spectrometer for vegetation analysis"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1987",
-          "event": "NASA JPL's AVIRIS, a 224-channel airborne imaging spectrometer (400-2500 nm), first measured spectral images.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Airborne_Visible/Infrared_Imaging_Spectrometer",
-            "title": "Airborne Visible/Infrared Imaging Spectrometer"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1989",
-          "event": "ITRES flew and sold the first commercial CASI airborne imaging spectrometer.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.itres.com/?p=10001",
-            "title": "ITRES company history"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-01",
-          "event": "Market report on hyperspectral imaging profiles many suppliers (Headwall, Specim, Resonon, Corning, Cubert, Ximea, imec, among others) and sizes the market at USD 301.4 million in 2024.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.researchandmarkets.com/report/hyperspectral-imaging",
-            "title": "Hyperspectral Imaging Market"
-          }
-        }
-      ]
-    },
     "tech:ai-biodiversity-monitoring-1b7685fa-8a46-4998-866a-9a869c31f87a": {
       "level": 7,
       "explainer": "ai-biodiversity-monitoring",
@@ -5400,244 +6332,6 @@
           "source": {
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775399",
             "title": "Accuracy of a Smartphone-Based Object Detection Model, PlantVillage Nuru, in Identifying the Foliar Symptoms of the Viral Diseases of Cassava–CMD and CBSD"
-          }
-        }
-      ]
-    },
-    "tech:lidar-light-detection-and-ranging-9c44f03d-8009-40e6-b4df-288c271a350f": {
-      "level": 9,
-      "explainer": "lidar",
-      "explainer_text": {
-        "headline": "LiDAR times a laser pulse out and back, and turns each echo into a measured point.",
-        "caption": "A scanner steers rapid pulses across the surfaces in view, and the points build a precise 3D model."
-      },
-      "description": [
-        "Light Detection and Ranging (LiDAR) technology provides precise, real-time data that can enhance city planning, transportation systems, and environmental monitoring. Often referred to as laser scanning, this remote sensing technology measures distances by illuminating a target with laser light and analysing the reflected light.",
-        "LiDAR systems consist of a laser, a scanner, and a GPS receiver, and they can be mounted on vehicles, drones, satellites, stationary platforms or even smartphones. They work by emitting rapid laser pulses and capturing the time it takes for these pulses to bounce back from surfaces, allowing for precise measurements and high-resolution 3D modelling. This data is used to monitor traffic flow, assess the structural integrity of infrastructure, map green spaces, and manage utility networks.",
-        "The primary function of LiDAR is to produce detailed, high-resolution spatial data, which is invaluable for urban planning and management. For instance, in transportation, LiDAR can monitor traffic flow and density in real-time, helping to reduce congestion and optimise traffic light timings, making it an essential feature of self-driving vehicles. In environmental management, it can map green spaces, monitor tree canopies, and assess air quality, contributing to more sustainable urban development. Additionally, LiDAR is instrumental in infrastructure maintenance, detecting structural issues in buildings, bridges, and roads before they become critical problems.",
-        "Moreover, by integrating this solution into urban systems, cities can enhance their resilience to climate change challenges. For example, LiDAR can model flood risks by mapping terrain elevations and water flow patterns, empowering cities to implement effective flood mitigation strategies. In disaster response, LiDAR's quick, detailed assessments of affected areas significantly improve emergency services' response times and effectiveness."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1930",
-          "event": "E. H. Synge proposes probing the upper atmosphere with a powerful searchlight beam and measuring the scattered light, the origin of the lidar idea.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Atmospheric_lidar",
-            "title": "Atmospheric lidar"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1961",
-          "event": "Hughes Aircraft builds Colidar (coherent light detecting and ranging), the first lidar-like laser ranging system, for satellite tracking.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Lidar",
-            "title": "Lidar"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1964-10-31",
-          "event": "NASA Goddard laser tracks Explorer 22 on the night of 31 October 1964, the first laser tracking of a satellite, with about 3 m range accuracy.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.nasa.gov/history/how-satellite-laser-ranging-got-its-start-50-years-ago/",
-            "title": "How Satellite Laser Ranging Got Its Start 50 Years Ago"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1971",
-          "event": "Apollo 15 flies a laser altimeter in lunar orbit; it measures slant range to the Moon's surface to +/-2 m during the mission.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://klabs.org/images/lola/apollo/apollo_15_laser_altimeter.htm",
-            "title": "Apollo 15 Laser Altimeter"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1985",
-          "event": "Optech delivers the Larsen-500 airborne scanning bathymetric lidar to the Canadian Hydrographic Service; the service later published the first chart based on lidar bathymetry.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/when-lasers-took-to-the-air-to-measure-the-earth",
-            "title": "When Lasers Took to the Air to Measure the Earth"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2024",
-          "event": "Over 1.6 million automotive lidar units shipped in 2024 by several suppliers, alongside long-established airborne and terrestrial survey lidar from other makers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.edge-ai-vision.com/2025/06/china-takes-the-lead-in-automotive-lidar-a-market-set-to-quadruple-by-2030/",
-            "title": "China Takes the Lead in Automotive LiDAR"
-          }
-        }
-      ]
-    },
-    "tech:volumetric-capture-studios-863caa3e-65d1-4cb5-b2a5-b92a0d056905": {
-      "level": 9,
-      "explainer": "volumetric-capture-studios",
-      "explainer_text": {
-        "headline": "A ring of calibrated cameras turns a performance into a 3D actor that can be viewed from any side.",
-        "caption": "Games and XR can reuse the captured actor without bespoke CGI, though cost per minute and data volumes remain high."
-      },
-      "description": [
-        "Multi-camera rigs surround performers with hundreds of calibrated RGB and depth cameras, synchronized lighting, and high-bandwidth recorders. This allows for the reconstruction of every pose, cloth fold, and facial nuance as a watertight 3D asset. Reconstruction pipelines stitch these feeds into voxel grids or Gaussian splats, retarget them onto rigs, and export USD or Unreal-ready sequences. Some studios also capture IMU data and audio, creating fully immersive performances ready for VR or AR playback.",
-        "AAA game teams utilize volumetric libraries for lifelike background actors, while sports broadcasters integrate volumetric athletes into mixed-reality desk shows. Live-service titles can feature \"digital cameos\" from musicians or influencers without bespoke CGI, and filmmaking workflows can reuse captured stunts across sequels. Shared capture hubs also enable micro-studios to rent time for producing cinematic cutscenes.",
-        "The technology is TRL 7, with commercial operators like Metastage, 8i, and Microsoft Mixed Reality Capture. However, cost per minute and data volumes remain high. Standards efforts within MPEG's V3C and Apple/Adobe's Reality codecs aim to make volumetric assets streamable over consumer networks, while cloud reconstruction reduces turnaround times. As capture trucks, pop-up domes, and affordable sensor kits proliferate, volumetric performances are expected to become more accessible."
-      ],
-      "history": [
-        {
-          "level": 4,
-          "reached_on": "1995",
-          "event": "CMU built the 3D Dome, a geodesic dome with 51 cameras, as a lab rig for reconstructing 3D scenes of real events.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
-            "title": "Virtualized Reality history"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2010",
-          "event": "4DViews set up a volumetric video recording studio in Tokyo for Crescent Inc.'s DigiCast studio, an early commercial installation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.4dviews.com/about-us",
-            "title": "About us - 4Dviews"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018",
-          "event": "4Dviews launched HOLOSYS, a volumetric capture system sold with software licence and training.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.4dviews.com/about-us",
-            "title": "About us - 4Dviews"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2019-10-31",
-          "event": "Several operators sold volumetric capture: Microsoft's studios and licensed partners Metastage (Los Angeles) and Dimension (London), with customers such as The New York Times, the British Open and Madonna.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.microsoft.com/source/features/work-life/microsoft-mixed-reality-capture-studios-create-holograms-to-educate-and-entertain/",
-            "title": "Microsoft Mixed Reality Capture Studios create holograms to educate and entertain"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "A pivotal technology for developing XR experiences, volumetric video is the capture of a space, figure, or event in 3D.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Volumetric Video",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-138"
-        },
-        {
-          "year": 2022,
-          "statement": "A pivotal technology for developing XR experiences and environments in the metaverse that emulate real spaces, volumetric video is the capture of a space, figure, or event in 3D.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Volumetric Video",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-169"
-        },
-        {
-          "year": 2023,
-          "statement": "A pivotal technology for generating XR content in the metaverse that emulates real spaces and forms, volumetric video is a method of capturing dynamic environments and figures in 3D.",
-          "verdict": "faded",
-          "about": {
-            "title": "Volumetric Video",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-203"
-        },
-        {
-          "year": 2024,
-          "statement": "Volumetric capture and highspeed connectivity are enabling larger-than-life hologram shows, with digital 3D renderings of human and animal performers alike taking over every stage.",
-          "verdict": null,
-          "about": {
-            "title": "The Holographic Live Performance",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-693"
-        }
-      ]
-    },
-    "tech:photogrammetry-capture-rigs-c3f81dc3-d7b9-4bb8-950f-c20e826aa771": {
-      "level": 7,
-      "explainer": "photogrammetry-capture-rigs",
-      "explainer_text": {
-        "headline": "Synchronized cameras surround a real subject and turn it into a game-ready asset.",
-        "caption": "Digital doubles of costumes, sets and props can match the real thing and go into Unreal, Unity or USD pipelines."
-      },
-      "description": [
-        "Photogrammetry capture rigs employ synchronized multi-camera arrays, often numbering in the dozens or hundreds, to scan real-world objects and actors. These systems are designed to capture subjects within a defined scanning volume, generating high-fidelity, game-ready assets. As of mid-2026, the outputs from these rigs are directly compatible with major game engines like Unreal and Unity, as well as USD-based authoring pipelines, streamlining the integration of scanned content into virtual production workflows.",
-        "The significance of these rigs lies in their ability to bridge the gap between the physical and digital realms for media and entertainment. By December 2026, AAA art teams are leveraging these rigs to create digital doubles of costumes, sets, and hero props, ensuring that virtual assets precisely match their real-world counterparts. This direct integration into popular development tools facilitates efficient asset creation and iteration.",
-        "Ongoing innovation is focused on enhancing the accessibility and efficiency of photogrammetry capture. Startups are developing collapsible dome configurations to reduce the physical footprint of rigs and are exploring neural reconstruction techniques to decrease the number of cameras required for a successful scan. These advancements aim to make the technology more versatile and cost-effective, complementing the established adoption by major studios."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1864-08-09",
-          "event": "François Willème patented photosculpture, which was granted as US patent 43,822. In the process, 24 cameras in a ring photograph a subject at the same time, and a pantograph traces the profiles to reproduce the subject in 3D. This is the multi-camera capture-rig idea before digital methods.",
-          "confidence": "low",
-          "source": {
-            "url": "https://historyofinformation.com/detail.php?id=3876",
-            "title": "François Willème Invents Photosculpture: Early 3D Imaging"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995-06",
-          "event": "Carnegie Mellon researchers captured a scene with 10 synchronized cameras in a 5 m dome and built textured 3D meshes from multi-baseline stereo.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cs.cmu.edu/~virtualized-reality/papers/RepVis/RepVis.html",
-            "title": "Virtualized Reality: Concepts and Early Results"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1995",
-          "event": "CMU built the 3D Dome, a 5 m geodesic dome with 51 cameras looking at a common capture volume, used to digitize events for virtualized reality.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cs.cmu.edu/~virtualized-reality/page_History.html",
-            "title": "Virtualized Reality history: 3D Dome"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2016-04",
-          "event": "3Lateral scanned Ninja Theory's actress with a 90-camera rig. The data drove a face rig running in real time in Unreal Engine 4. The scan predates the article.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.fxguide.com/?p=185219",
-            "title": "fxguide: Ninja Theory / 3Lateral Hellblade face scanning (Mike Seymour, 2016-04-24)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017",
-          "event": "Cygames installed an in-house body scanner with 224 cameras and 22 strobes. Its scan studio uses the scanner to make photogrammetry assets for its games.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://speakerdeck.com/cygames/gao-pin-zhi-nahuotogurametoridetawoqu-de-surutamenohadouea-and-sohutoueakai-fa",
-            "title": "高品質なフォトグラメトリデータを取得するためのハードウェア＆ソフトウェア開発"
           }
         }
       ]
