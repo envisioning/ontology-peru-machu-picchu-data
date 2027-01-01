@@ -3144,7 +3144,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:08:04.646Z",
+  "built_at": "2026-12-31T09:55:30.788Z",
   "implications": [
     {
       "id": "imp-2026-caps-rates",
@@ -3237,7 +3237,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Eliminates unpaid bot-hoarding of prime slots while forcing tour operators and travelers to commit immediately with passport details.",
-      "belief_delta": "Previously assumed automated Circuit 2 hoarding was an unavoidable byproduct of online sales; abolishing unpaid reservations proves structural rule changes can reclaim inventory for genuine travelers.",
+      "belief_delta": "Tickets now have to be paid at once, which makes it harder to hoard them.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3403,7 +3403,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Eliminating three-hour unpaid holds curbs automated hoarding of Circuit 2 slots, returning inventory to genuine travelers while forcing Cusco agencies to pre-fund purchases.",
-      "belief_delta": "Previously assumed progressive payment reminders could deter ticket scalpers; cutting unpaid holds from three hours to 15 minutes forces immediate pre-funded commitment across Cusco agencies.",
+      "belief_delta": "Cutting unpaid holds from three hours to 15 minutes forces immediate pre-funded commitment across Cusco agencies.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3431,7 +3431,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Landslide disruption beginning in early November compresses the reliable operating window of the Urubamba rail corridor well before peak February rains.",
-      "belief_delta": "Previously assumed landslide rail halts were confined to the February rainy peak; an early November closure compresses the reliable operating calendar by nearly three months.",
+      "belief_delta": "A rockslide stopped trains at Hidroeléctrica on 2 November, well before the usual February peak of the rains.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3445,7 +3445,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Waiving the SERNANP conservation fee during the rainy shoulder season stimulates domestic and inbound demand after a 6.3% Jan–Jul 2026 dip while keeping citadel caps intact.",
-      "belief_delta": "Previously assumed demand management focused exclusively on capping peak crowds; waiving SERNANP's conservation fee shows authorities now actively stimulate rainy shoulder-season visits after a 6.3% H1 dip.",
+      "belief_delta": "Waiving SERNANP's conservation fee shows authorities now actively stimulate rainy shoulder-season visits after a 6.3% H1 dip.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3460,7 +3460,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Two closures at the exact same kilometre marker within five weeks signal acute geotechnical instability requiring continuous LiDAR and slope-sensor monitoring.",
-      "belief_delta": "Previously assumed the November rockslide at km 111+800 was a one-off clearance event; a second failure at the exact same marker within five weeks signals chronic geotechnical instability.",
+      "belief_delta": "A second rockslide at the same kilometre within five weeks points to an unstable slope.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3475,7 +3475,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Suspending local trains 71/72 and 21/22 isolates down-valley communities and forces all rail traffic onto the single Ollantaytambo corridor.",
-      "belief_delta": "Previously assumed Hidroeléctrica rockslide closures were brief 48-hour clearings; an indefinite suspension cuts off down-valley communities and concentrates all traffic onto Ollantaytambo.",
+      "belief_delta": "The railway to Hidroeléctrica is closed with no date to reopen, so all visitors go through Ollantaytambo.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3490,7 +3490,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Splitting 2027 inventory into daily half-month drops spreads booking spikes across ten days while locking in predictable forward demand for Cusco tour operators.",
-      "belief_delta": "Previously assumed full-year ticket openings inevitably crashed checkout servers; splitting 2027 inventory into phased daily half-month drops establishes a repeatable load-leveling protocol.",
+      "belief_delta": "Splitting 2027 inventory into phased daily half-month drops establishes a repeatable load-leveling protocol.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3505,7 +3505,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Because train tickets, entry tickets and Inca Trail permits follow separate rules, the Ministry of Culture must handle new date or refund claims when a documented rail halt keeps visitors from Machu Picchu.",
-      "belief_delta": "Previously assumed Urubamba rail incidents were isolated weather events; the 2026 incidents listed in the guide reveal systemic single-track vulnerability compounded by unaligned train and citadel refund rules.",
+      "belief_delta": "The 2026 incidents listed in the guide reveal systemic single-track vulnerability compounded by unaligned train and citadel refund rules.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3520,7 +3520,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Intermittent checkout errors during high-concurrency releases push frustrated visitors back toward local agencies or Aguas Calientes walk-up queues.",
-      "belief_delta": "Previously assumed eliminating unpaid holds had resolved TuBoleto's booking bottlenecks; December 15 checkout glitches prove payment-gateway reliability is now the primary friction point.",
+      "belief_delta": "The first day of 2027 sales had failed card payments and some double charges, so the payment system needs work.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3535,7 +3535,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Slipping Chinchero to 2030 postpones the projected Sacred Valley arrival surge, giving MinCul and UNESCO a longer runway to enforce the 2026–2031 Master Plan.",
-      "belief_delta": "Previously assumed Chinchero Airport would flood the Sacred Valley with arrivals by 2027–2028; slipping the start of operations to the first half of 2030 buys MinCul and UNESCO a multi-year window to enforce dispersal.",
+      "belief_delta": "Slipping the start of operations to the first half of 2030 buys MinCul and UNESCO a multi-year window to enforce dispersal.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3549,7 +3549,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Transitioning to rolling 2027 releases with higher January 1 fees concentrates booking surges on TuBoleto and raises stakes for transparent payment reliability.",
-      "belief_delta": "Previously assumed 2027 ticketing would follow a single annual release at flat fees; rolling releases paired with January 1 fee hikes concentrate demand spikes on TuBoleto's payment stack.",
+      "belief_delta": "Rolling releases paired with January 1 fee hikes concentrate demand spikes on TuBoleto's payment stack.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3563,7 +3563,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Reaffirms continuous year-round operations under tightened circuit rules, countering misinformation that can distort seasonal booking demand.",
-      "belief_delta": "Previously assumed recurring rail halts and rockslides might trigger a precautionary citadel shutdown; reaffirming continuous year-round operations clarifies that access disruptions remain corridor-level rather than site-wide.",
+      "belief_delta": "Reaffirming continuous year-round operations clarifies that access disruptions remain corridor-level rather than site-wide.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -3617,7 +3617,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:peru-machu-picchu",
-    "checked_at": "2026-12-30T23:08:04.594Z",
+    "checked_at": "2026-12-31T09:55:30.732Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -3820,6 +3820,8 @@
         "caption": "A neural network on a phone or field device can flag it offline, with accuracy that depends on local training data."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Smartphones, field cameras and drones supply images of plants. A neural network trained on labeled examples of healthy and affected crops classifies what it sees. Near-infrared and thermal readings can reveal stress, such as changes in leaf temperature, that the eye misses. The model can run offline on a phone or field device.",
         "Farmers can get a diagnosis in the field without waiting for an agronomist or a laboratory test. Accuracy depends on training data that matches the local conditions, crop varieties and disease strains."
       ],
@@ -3894,6 +3896,8 @@
         "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots: 46 floating homes.",
+        "No record yet: Fiction, Dependencies.",
         "A floating home rests on a base that holds its weight on water, such as a pontoon platform or a set of steel drums. Anchors or guide posts keep it in position while the water level changes. The house above is often built from ordinary materials such as timber and steel.",
         "Floating homes give cities a way to live with floods and rising seas, using waterfront space where a fixed house would be at risk. The limit comes from movement: utility lines and shore connections must cope with a house that shifts with the water."
       ],
@@ -3980,6 +3984,8 @@
         "caption": "With spatial audio, a distant event can feel present instead of staying behind a flat screen."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Arrays of cameras capture people and places from many angles, and software combines the views into volumetric video, a moving three-dimensional recording. Spatial audio places each sound in its direction within that space. In a headset, viewers can turn, step closer and walk around what was recorded.",
         "The format is meant to make a distant event, such as a humanitarian crisis or an environmental disaster, feel present rather than framed on a flat screen. The recordings can also serve as three-dimensional archives of places and events."
       ],
@@ -4054,6 +4060,8 @@
         "caption": "A virtual element can stay anchored to a real spot, so a story can use the furniture already in the room."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "A spatial computing headset senses the room and shows it to the wearer through passthrough, a view of the physical surroundings. It draws computer-generated objects over that view. These virtual elements can stay anchored to real spots and respond to the space around them.",
         "The headsets serve immersive stories, games and virtual concerts that turn an ordinary room into the venue. Unlike virtual reality, which replaces the surroundings, they let a story use the furniture and space that are already there."
       ],
@@ -4150,6 +4158,8 @@
         "caption": "Piloted at archaeological sites, this kind of remote visit can widen access and help preserve fragile places."
       },
       "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Virtual visits reach a headset as 360° video or as a digital replica of the site, built with photogrammetry and laser scanning. In a telepresence visit, the person instead controls a robot at the destination, looking around and moving through the place. Spatial audio and haptic feedback can add sound and touch.",
         "The purpose is to open museums, heritage sites and natural parks to people who do not travel there. It can also spare fragile places some of the wear that visitors cause."
       ],
@@ -4216,6 +4226,8 @@
         "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A tourism risk intelligence platform collects feeds such as disease surveillance, satellite weather, crime figures and transport disruptions. Language processing reads news, social media and official advisories in many languages. Machine learning links related risk factors and rates the threat at each location, which a mapping system places geographically.",
         "Travel teams use the ratings to reroute trips, start evacuations or warn travelers nearby. Unlike an occasional government advisory, the assessment changes as a threat develops."
       ],
@@ -4250,38 +4262,20 @@
         "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The assistant keeps records of features such as entrance widths, elevators, tactile paving, audio signals and quiet spaces. These come from traveler reports, venue details and live sensors, and computer vision can analyze physical spaces. Software matches the records to a traveler's stated needs and answers questions in everyday language. When something such as an elevator fails, it sends an alert and suggests another route.",
         "Such assistants support a journey from early research to finding the way on site. Unlike general travel guides, they aim to say whether a particular place or route suits a particular person."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "2010-12",
-          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
-          "confidence": "low",
-          "source": {
-            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
-            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-03",
-          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
-            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2014-10",
-          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
+          "reached_on": "2002",
+          "event": "Beale and Briggs reported MAGUS, a GIS tool that helps wheelchair users plan routes around urban barriers. It drew on wheelchair users' knowledge of those barriers, and the project applied and tested it in Northampton, UK.",
           "confidence": "medium",
           "source": {
-            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
-            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
+            "url": "https://dl.gi.de/items/75b78fd4-ef26-4522-a567-f46d37e5202e/full",
+            "title": "A GIS-based Route Mapping Tool for Disabled Access in Urban Environments"
           }
         },
         {
@@ -4336,6 +4330,8 @@
         "caption": "Warning signs can be identified days or weeks ahead, which leaves time for corrective action."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Instruments inside the dam include piezometers, which measure water pressure, and inclinometers, which register ground tilting. Automated survey stations and satellite radar track movement of the surface. A central platform compares these readings with models of the ground and uses machine learning to find patterns that signal instability.",
         "The system raises an alert when readings pass set thresholds, so engineers can act on warning signs that periodic inspections could miss. Its difficulty lies in telling a real trend toward failure apart from normal variation in the readings."
       ],
@@ -4380,6 +4376,8 @@
         "caption": "Materials can be told apart by spectral detail that a three-band RGB camera averages away."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A hyperspectral sensor splits light from a scene into narrow wavelength bands, from visible to shortwave infrared, and builds a spectrum for each pixel. Every material absorbs and reflects light in its own way. Software reads these signatures to classify minerals, plant stress, plastics, gases or biological tissue.",
         "The method identifies what things are made of without physical samples, using detail that a three-band color camera averages away. Because every pixel carries a full spectrum, the data volume is large, and the readings need careful calibration."
       ],
@@ -4464,6 +4462,9 @@
         "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A phone, tablet or headset films the site and draws a three-dimensional model of the proposal over the live view. Computer vision and satellite positioning anchor the model to real coordinates. As the viewer walks around, the virtual structure stays in place among the real streets and buildings.",
         "Planners and residents use it to judge the scale, massing and fit of a project before construction. Unlike blueprints or renderings, it needs no skill in reading drawings, which helps more people comment on a design and spot conflicts early."
       ],
@@ -4760,6 +4761,8 @@
         "caption": "Teams can explore more design options and see their trade-offs before anything is built."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
         "Planners enter constraints and goals, such as density, sunlight hours, building heights, green space and walking distance to transit. Machine learning models trained on existing urban environments work with parametric rules and optimization algorithms to arrange roads, land uses and buildings. The system returns many candidate layouts that can be compared.",
         "Design teams use it to explore far more options than they could draw by hand, and to catch costly flaws before construction. Visualizing the trade-offs between layouts also gives residents something concrete to discuss."
       ],
@@ -4836,6 +4839,9 @@
         "caption": "Operators get measurable engagement, which helps them show community value beyond physical amenities."
       },
       "description": [
+        "Its parts work together in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "The platform brings an event calendar, interest groups and message channels into one app. Property managers post announcements, organize activities and collect feedback through it. Some versions use algorithms to suggest which residents might connect, and add game-like rewards to encourage them to take part.",
         "Its job is to reduce isolation in dense housing by giving neighbors a reason and a place to meet. Operators also get a measure of how many residents take part, beyond what physical amenities show."
       ],
@@ -4882,6 +4888,8 @@
         "caption": "Games and XR can reuse the captured actor without bespoke CGI, though cost per minute and data volumes remain high."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Hundreds of calibrated color and depth cameras record the performer under synchronized lighting. Software combines the video feeds into a 3D reconstruction, built from small volume cells or soft points called Gaussian splats. The result can be fitted to a digital skeleton and exported to a game engine. Some studios also record motion sensors and audio.",
         "Games, extended reality and film can reuse a real performance, including poses, cloth folds and facial detail, without building the character by hand. Recording every angle has a price in data, since the captured files are very large."
       ],
@@ -4998,6 +5006,8 @@
         "caption": "Code handles payment and cancellation on a blockchain, with the aim of cutting commission so providers keep more revenue."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "A smart contract, a program that carries out agreed terms, takes the travel agency's place between traveler and provider. It handles payment and cancellation, and travelers pay with cryptocurrency or digital tokens. Each booking goes onto a blockchain, a shared record that both sides can trust without a central authority.",
         "These markets aim to cut commission fees, so providers keep more of each sale and can potentially charge travelers less. Storing reviews and traveler preferences on the blockchain is meant to show that feedback is authentic and give users control of their data."
       ],
@@ -5062,6 +5072,8 @@
         "caption": "Researchers, travelers and tourism operators can draw on authenticated content, with a route to sharing revenue with the community."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The archive takes in oral histories and traditional performances as audio and video recordings, alongside images processed by photogrammetry. Contributions from community members are organized into structured records, and spatial mapping links each practice to its place. Machine learning can transcribe and analyze speech, including endangered dialects. The community curates the collection and sets the terms of access.",
         "The aim is to keep living knowledge available to younger generations while its holders decide what to share. Unlike an ordinary collection, the archive can attach cultural protocols to material and keep community accounts beside institutional ones. Researchers and visitors can draw on authenticated content."
       ],
@@ -5096,6 +5108,8 @@
         "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The twin joins a 3D model of a city or region with data from sensors, mobile devices and social media. Mapping software, computer vision and machine learning turn these inputs into a view of visitor movements, infrastructure use and environmental conditions. Planners then change something in the model, such as an attraction's opening hours, and simulate the effect.",
         "It is meant to help destination managers spot bottlenecks and spread visitors more evenly. A plan to redirect people can be tried on the replica before it reaches the streets."
       ],
@@ -5162,6 +5176,8 @@
         "caption": "Sound, camera, satellite and eDNA data from remote areas can raise early alerts for illegal logging, poaching or deforestation."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The monitoring network gathers data from acoustic sensors, camera traps, satellite imagery and eDNA samples, which hold genetic traces left by organisms. Machine learning models recognize animals in images and classify recorded sounds, including specific calls or distress signals. The same analysis picks out threats, such as the noise of a chainsaw, and can send an alert to rangers.",
         "It is meant to watch large or remote areas continuously, where traditional surveys send specialists to cover small areas at infrequent intervals. Early warnings of illegal logging, poaching or deforestation give authorities a chance to step in before the damage grows."
       ],
@@ -5226,6 +5242,8 @@
         "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
         "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
       ],
@@ -5347,6 +5365,8 @@
     "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
       ]
@@ -5359,6 +5379,8 @@
         "caption": "If the site is damaged or destroyed, the digital record survives and can still be studied from far away."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Capture teams scan a site or object with high-resolution 3D scanners or LiDAR, which measures distance with laser pulses. Photogrammetry adds shape and texture from overlapping photographs, and software builds these into an immersive model. Spectral imaging can reveal details the eye misses, while repeated captures document change over time.",
         "The models preserve a record that survives if the original is damaged or destroyed by conflict, extreme weather or development. They also let people study or tour fragile and inaccessible places from far away, as a complement to physical conservation."
       ],
@@ -5433,6 +5455,8 @@
         "caption": "Strain or temperature changes alter the light scattered back, so movement between point sensors can be detected as it happens."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "An instrument sends light into the fiber and analyzes the small share that scatters back from imperfections in the glass. Strain, temperature and vibration change this backscatter, known as Rayleigh or Brillouin scattering. The changes show what is happening at positions along the whole cable.",
         "Engineers use it to watch for landslides, rockfall and ground movement as they happen, including in the gaps that separate point sensors leave. The cable must be firmly coupled to the ground, since movement that does not reach the fiber goes unrecorded."
       ],
@@ -5507,6 +5531,8 @@
         "caption": "Growers see how conditions differ across a field and can act on the patch that needs it, instead of relying on a few readings."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "Sensor nodes placed in fields and farm buildings take readings of local conditions and machinery. They send the data over long-range, low-power radio or cellular links, such as LoRaWAN or NB-IoT. Some nodes process readings themselves and raise an alert at once, without waiting for a central system.",
         "Continuous readings replace occasional samples taken by hand. Growers can see how conditions differ across a field and treat only the patch that needs it. Monitoring machinery also helps them service equipment before it fails."
       ],
@@ -5693,6 +5719,8 @@
         "caption": "A scanner steers rapid pulses across the surfaces in view, and the points build a precise 3D model."
       },
       "description": [
+        "It is fully proven, and it is the standard choice in the United States.",
+        "No record yet: Cost, Barriers, Fiction.",
         "A LiDAR unit emits laser light, often steered by a scanner, and a detector catches what surfaces reflect back. The travel time or phase shift of each return gives the distance to one point. Millions of such measurements form a point cloud. A positioning receiver can record where they were taken.",
         "LiDAR maps terrain, forests, cities and infrastructure, and helps vehicles and robots locate obstacles by measuring depth directly. Its limits come from light itself: hidden surfaces return no points, fog and snow weaken the beam, and eye safety caps laser power."
       ],
@@ -5799,6 +5827,8 @@
         "caption": "Forecasts can arrive much sooner, though rare extreme events stay hard because there is little data to learn them from."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots.",
+        "No record yet: Cost, Fiction.",
         "A machine learning forecaster is trained on historical weather records, satellite imagery, radar data and atmospheric measurements. From these it learns how weather patterns tend to develop. To make a forecast, the trained model takes in observations from sources such as satellites and weather stations and predicts the conditions that follow.",
         "The models are for producing forecasts much faster and with less computing than numerical weather prediction, for uses such as disaster preparedness, farming and renewable power. Their limit comes from learning by example: rare extreme events leave little data to learn from, so they are harder to predict."
       ],
@@ -5885,6 +5915,8 @@
         "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A participation platform puts planning documents online as interactive maps or 3D models, often built on geographic information systems. Residents explore a proposal, then respond through surveys, comments or discussion features. Planners receive these contributions as a documented record of community priorities. Some versions link to a digital twin of the city to show effects on traffic, sunlight or green space.",
         "These platforms let people take part at times and in formats that suit them, and help planners spot concerns early. Their built-in limit is the online channel itself: residents without digital access are left out, so the comments may not represent the whole community."
       ],
@@ -5949,6 +5981,8 @@
         "caption": "Digital doubles of costumes, sets and props can match the real thing and go into Unreal, Unity or USD pipelines."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The cameras of a rig photograph the subject from many angles at once. Software matches feature points between the overlapping images to work out where each view was taken from. It then estimates depth for every view, fuses those depth maps into a surface model and colors the surface from the photos.",
         "Such rigs serve to make digital doubles of actors, costumes, sets and props that match the originals inside a game engine or virtual production."
       ],
@@ -6013,6 +6047,8 @@
         "caption": "Travellers support conservation by booking verified, community-owned experiences, with no separate donation to arrange."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The marketplace screens each offer through its own verification or outside certification before travelers can book it. It tracks measures such as local jobs, carbon footprint per booking and money reaching the community. A share of the platform's fee goes automatically to restoration projects.",
         "The aim is to steer bookings toward locally owned guesthouses, family-run tour operators and community-managed nature experiences, whereas conventional booking systems mainly optimize for price and convenience. Travelers can also support conservation without arranging a separate donation."
       ],
@@ -6057,6 +6093,8 @@
         "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Each robot locates itself by satellite positioning and maps its surroundings with cameras and sensors such as lidar. Vision models tell crops from weeds, judge plant health and spot ripe produce. Tools on the robot then spray, feed or pick the individual plant, and several robots can share tasks over a wireless mesh network.",
         "These machines take on repetitive field work where labor is scarce. Instead of treating a whole field alike, they apply herbicide or nutrients only where a plant needs it. Their light weight also presses the soil less than heavy machinery does."
       ],
@@ -6143,6 +6181,8 @@
         "caption": "Banks can train fraud detection and work with outside developers without exposing customer data."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction.",
         "A generative model learns the distributions and correlations in a real dataset, then samples new records that follow them. In a generative adversarial network, one network produces samples while a second judges how real they look. Diffusion models and variational autoencoders are other options. Physics-based simulators instead model a real process and record what its sensors would see.",
         "Teams use the output to train and test software when real data is scarce, sensitive or lacks rare events such as equipment failures. It is not automatically anonymous: a model can leak details of its training records, and stronger guarantees need methods such as differential privacy."
       ],
@@ -6310,6 +6350,42 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-567"
         }
       ]
+    }
+  },
+  "compare_finding": {
+    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "line": "Visitors",
+    "since": 2023,
+    "share": false,
+    "maps": {
+      "jordan-petra": {
+        "from": 1.155,
+        "to": 0.58255
+      },
+      "italy-venice": {
+        "from": 5.664611,
+        "to": 5.858664999999999
+      },
+      "spain-barcelona": {
+        "from": 15.6,
+        "to": 16
+      },
+      "japan-kyoto": {
+        "from": 50.28,
+        "to": 62.79
+      },
+      "peru-machu-picchu": {
+        "from": 0.956,
+        "to": 1.5423499999999999
+      },
+      "cambodia-angkor": {
+        "from": 0.7980689999999999,
+        "to": 0.955131
+      },
+      "ecuador-galapagos": {
+        "from": 0.32947499999999996,
+        "to": 0.290404
+      }
     }
   }
 }
