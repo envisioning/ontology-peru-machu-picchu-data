@@ -587,7 +587,173 @@
         "weight": 5
       }
     ],
-    "links": []
+    "links": [
+      {
+        "to": "mincul-peru",
+        "kind": "offered_by",
+        "from": "timed-circuit-tickets"
+      },
+      {
+        "to": "tuboleto-platform",
+        "kind": "sells_through",
+        "from": "timed-circuit-tickets"
+      },
+      {
+        "to": "aguas-calientes-box-office",
+        "kind": "sells_through",
+        "from": "timed-circuit-tickets"
+      },
+      {
+        "to": "international-visitors",
+        "kind": "serves",
+        "from": "timed-circuit-tickets"
+      },
+      {
+        "to": "domestic-andean-visitors",
+        "kind": "serves",
+        "from": "timed-circuit-tickets"
+      },
+      {
+        "to": "carrying-capacity-enforcement",
+        "kind": "made_with",
+        "from": "timed-circuit-tickets"
+      },
+      {
+        "to": "direct-purchase-anti-bot",
+        "kind": "made_with",
+        "from": "timed-circuit-tickets"
+      },
+      {
+        "to": "llaqta-citadel",
+        "kind": "uses",
+        "from": "timed-circuit-tickets"
+      },
+      {
+        "to": "sernanp",
+        "kind": "offered_by",
+        "from": "sanctuary-conservation-access"
+      },
+      {
+        "to": "domestic-andean-visitors",
+        "kind": "serves",
+        "from": "sanctuary-conservation-access"
+      },
+      {
+        "to": "historic-sanctuary",
+        "kind": "uses",
+        "from": "sanctuary-conservation-access"
+      },
+      {
+        "to": "rail-operators",
+        "kind": "offered_by",
+        "from": "rail-shuttle-transport"
+      },
+      {
+        "to": "consettur-bus",
+        "kind": "offered_by",
+        "from": "rail-shuttle-transport"
+      },
+      {
+        "to": "urubamba-rail-corridor",
+        "kind": "uses",
+        "from": "rail-shuttle-transport"
+      },
+      {
+        "to": "hiram-bingham-road",
+        "kind": "uses",
+        "from": "rail-shuttle-transport"
+      },
+      {
+        "to": "international-visitors",
+        "kind": "serves",
+        "from": "rail-shuttle-transport"
+      },
+      {
+        "to": "mincul-peru",
+        "kind": "offered_by",
+        "from": "tuboleto-platform"
+      },
+      {
+        "to": "mincul-peru",
+        "kind": "offered_by",
+        "from": "aguas-calientes-box-office"
+      },
+      {
+        "to": "cusco-tour-operators",
+        "kind": "affects",
+        "from": "direct-purchase-anti-bot"
+      },
+      {
+        "to": "mincul-peru",
+        "kind": "delivers_with",
+        "from": "direct-purchase-anti-bot"
+      },
+      {
+        "to": "mincul-peru",
+        "kind": "delivers_with",
+        "from": "carrying-capacity-enforcement"
+      },
+      {
+        "to": "inca-trail-network",
+        "kind": "affects",
+        "from": "cx-climate-landslides"
+      },
+      {
+        "to": "urubamba-rail-corridor",
+        "kind": "affects",
+        "from": "cx-climate-landslides"
+      },
+      {
+        "to": "geotechnical-slope-monitoring",
+        "kind": "affects",
+        "from": "cx-climate-landslides"
+      },
+      {
+        "to": "historic-sanctuary",
+        "kind": "affects",
+        "from": "master-plan-2026-2030"
+      },
+      {
+        "to": "sernanp",
+        "kind": "delivers_with",
+        "from": "february-trail-maintenance"
+      },
+      {
+        "to": "inca-trail-network",
+        "kind": "affects",
+        "from": "february-trail-maintenance"
+      },
+      {
+        "to": "llaqta-citadel",
+        "kind": "checks",
+        "from": "unesco-whc"
+      },
+      {
+        "to": "international-visitors",
+        "kind": "affects",
+        "from": "cx-chinchero-airport"
+      },
+      {
+        "to": "rail-shuttle-transport",
+        "kind": "affects",
+        "from": "cx-concession-protests"
+      },
+      {
+        "to": "aguas-calientes-residents",
+        "kind": "affects",
+        "from": "cx-concession-protests"
+      },
+      {
+        "to": "carrying-capacity-enforcement",
+        "kind": "affects",
+        "from": "cx-unesco-oversight"
+      },
+      {
+        "to": "master-plan-2026-2030",
+        "kind": "affects",
+        "from": "cx-unesco-oversight"
+      }
+    ]
   },
   "doc_links": [],
   "starlings_live": null,
@@ -3144,7 +3310,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-31T09:55:30.788Z",
+  "built_at": "2027-01-01T13:20:24.823Z",
   "implications": [
     {
       "id": "imp-2026-caps-rates",
@@ -3617,7 +3783,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:peru-machu-picchu",
-    "checked_at": "2026-12-31T09:55:30.732Z",
+    "checked_at": "2027-01-01T13:20:24.773Z",
     "gaps": [
       {
         "kind": "unlinked_challenge",
@@ -3837,23 +4003,13 @@
           }
         },
         {
-          "level": 2,
-          "reached_on": "2010-07-27",
-          "event": "The Institute of Vegetables and Flowers filed a patent for a machine-vision method and system for real-time diagnosis of vegetable leaf diseases in fields and greenhouses.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/CN102334422A/en",
-            "title": "CN102334422A - Machine vision based real-time diagnosis method and system of vegetable leaf diseases"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2016-04-11",
-          "event": "Mohanty, Hughes and Salathé trained a deep CNN on 54,306 PlantVillage leaf images and classified 14 crops and 26 diseases at 99.35% on held-out data (lab-condition images).",
+          "reached_on": "1994-11",
+          "event": "Hetzroni, Miles and colleagues used video images of plants with neural network and statistical classifiers to determine plant condition; Hetzroni's Purdue dissertation on this work tested lettuce with iron, zinc and nitrogen deficiencies.",
           "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/abs/1604.03169",
-            "title": "Using Deep Learning for Image-Based Plant Disease Detection"
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11540182/",
+            "title": "Machine vision monitoring of plant health (Adv Space Res. 1994;14(11):203-12)"
           }
         },
         {
@@ -4779,12 +4935,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2011-02",
-          "event": "Yusuf, Georgakis and Nwagboso (Univ. of Wolverhampton) published an L-system plus genetic-algorithm method that generates and optimizes urban regeneration layouts (lot subdivision and building placement).",
-          "confidence": "medium",
+          "reached_on": "1999-06",
+          "event": "Richard Balling and colleagues at Brigham Young University used a genetic algorithm to generate and compare land-use and street-corridor plans for Provo, Utah, and published the work in the Journal of Urban Planning and Development.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.itcon.org/paper/2011/22",
-            "title": "Procedural lot generation for evolutionary urban layout optimization in urban regeneration decision support"
+            "url": "https://magazine.byu.edu/article/propagating-city-plans",
+            "title": "Propagating City Plans: A Genetic Approach to the Problems of Urban Growth"
           }
         },
         {
@@ -4925,23 +5081,13 @@
           }
         },
         {
-          "level": 7,
-          "reached_on": "2010",
-          "event": "4DViews set up a volumetric video recording studio in Tokyo for Crescent Inc.'s DigiCast studio, an early commercial installation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.4dviews.com/about-us",
-            "title": "About us - 4Dviews"
-          }
-        },
-        {
           "level": 8,
-          "reached_on": "2018",
-          "event": "4Dviews launched HOLOSYS, a volumetric capture system sold with software licence and training.",
-          "confidence": "medium",
+          "reached_on": "2009-08-04",
+          "event": "4D View Solutions, a French maker of real-time 3D video capture systems, announced a partnership with EON Reality and said clients were already using its capture platforms, including to create virtual body doubles for film and advertising.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.4dviews.com/about-us",
-            "title": "About us - 4Dviews"
+            "url": "https://eonreality.com/eon-reality-4d-view-solutions-put-real-people-virtual-3d-meetings/",
+            "title": "EON Reality and 4D View Solutions put Real People in Virtual 3D Meetings"
           }
         },
         {
@@ -5006,8 +5152,8 @@
         "caption": "Code handles payment and cancellation on a blockchain, with the aim of cutting commission so providers keep more revenue."
       },
       "description": [
-        "A prototype works in real conditions, and commercial use is at an early stage.",
-        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A smart contract, a program that carries out agreed terms, takes the travel agency's place between traveler and provider. It handles payment and cancellation, and travelers pay with cryptocurrency or digital tokens. Each booking goes onto a blockchain, a shared record that both sides can trust without a central authority.",
         "These markets aim to cut commission fees, so providers keep more of each sale and can potentially charge travelers less. Storing reviews and traveler preferences on the blockchain is meant to show that feedback is authentic and give users control of their data."
       ],
@@ -5234,134 +5380,6 @@
         }
       ]
     },
-    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
-      "level": 7,
-      "explainer": "climate-adaptive-infrastructure",
-      "explainer_text": {
-        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
-        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
-        "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
-        "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
-            "title": "Passive daytime radiative cooling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1967-03-21",
-          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US3310102A/en",
-            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1972",
-          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
-            "title": "Investigation of porous pavements for urban runoff control"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1980-11",
-          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6541558",
-            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1991",
-          "event": "Lawrence Berkeley Laboratory began monitoring high-albedo roof coatings on one house and two school bungalows in Sacramento (summers 1991 and 1992), measuring cooling energy and peak power savings.",
-          "confidence": "high",
-          "source": {
-            "url": "https://eta-publications.lbl.gov/bibcite/export/bibtex/bibcite_reference/25693",
-            "title": "Peak power and cooling energy savings of high-albedo roofs (Energy and Buildings 25, 1997)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007",
-          "event": "The Buoyant Foundation Project's first amphibious retrofit prototype, a shotgun-style house in New Orleans, floated in a flood test with water pumped from the nearby river.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.greenmatters.com/home/2018/01/04/ML8rn/engineers-have-developed-a-system-to-make-houses-float-during-flooding",
-            "title": "Engineers Have Developed a System to Make Houses Float During Flooding"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12",
-          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
-            "title": "This California company wants to make modern AC obsolete"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Hybrid Urban Systems",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
-        }
-      ]
-    },
     "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
       "level": 9,
       "description": [
@@ -5369,6 +5387,38 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1987-10-02",
+          "event": "Mitsubishi Electric filed a Japanese patent application, later granted as US 4,924,416, for detecting how crowded an elevator hall is from television camera images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4924416A/en",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-11-15",
+          "event": "London Luton Airport chose Xovis, after competitive bidding, to supply 3D sensors and software that track passengers anonymously at its checkpoints.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aviationpros.com/airport-business/security-safety-compliance/press-release/12381348/xovis-ag-london-luton-airport-chooses-xovis",
+            "title": "London Luton Airport Chooses Xovis"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-01-30",
+          "event": "A market report announcement listed many vendors of crowd analytics, including NEC, Nokia, Sightcorp, AGT International, CrowdVision and iOmniscient.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/global-crowd-analytics-market-2018-2019--forecast-2024---key-players-are-nec-nokia--sightcorp-300786615.html",
+            "title": "Global Crowd Analytics Market 2018-2019 & Forecast to 2024"
+          }
+        }
       ]
     },
     "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
@@ -5399,16 +5449,6 @@
           "level": 2,
           "reached_on": "1860",
           "event": "Meydenbauer wrote a memorandum to the Prussian state conservator von Quast formulating the first basic ideas of photogrammetry for documenting monuments.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
-            "title": "Messbildverfahren (Meydenbauer)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1867",
-          "event": "First tests of Meydenbauer's purpose-built measuring camera on a town church and terrain in Freyburg an der Unstrut.",
           "confidence": "medium",
           "source": {
             "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
@@ -6350,41 +6390,40 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-567"
         }
       ]
+    },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      }
     }
   },
   "compare_finding": {
-    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "text": "Petra receives 49% fewer visitors than in 2019, Kyoto 17% more.",
     "line": "Visitors",
-    "since": 2023,
+    "since": 2019,
     "share": false,
     "maps": {
       "jordan-petra": {
-        "from": 1.155,
+        "from": 1.135,
         "to": 0.58255
       },
       "italy-venice": {
-        "from": 5.664611,
+        "from": 5.523283,
         "to": 5.858664999999999
       },
       "spain-barcelona": {
-        "from": 15.6,
+        "from": 16.1,
         "to": 16
       },
       "japan-kyoto": {
-        "from": 50.28,
+        "from": 53.52,
         "to": 62.79
       },
       "peru-machu-picchu": {
-        "from": 0.956,
+        "from": 1.585262,
         "to": 1.5423499999999999
-      },
-      "cambodia-angkor": {
-        "from": 0.7980689999999999,
-        "to": 0.955131
-      },
-      "ecuador-galapagos": {
-        "from": 0.32947499999999996,
-        "to": 0.290404
       }
     }
   }
